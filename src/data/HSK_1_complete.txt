@@ -1,0 +1,556 @@
+================================================================================
+                                     HSK 1                                      
+================================================================================
+
+                                   VOCABULARY                                   
+--------------------------------------------------------------------------------
+
+1. 爱
+2. 八
+3. 爸爸
+4. 杯子
+5. 北京
+6. 本
+7. 不
+8. 不客气
+9. 菜
+10. 茶
+11. 吃
+12. 出租车
+13. 打电话
+14. 大
+15. 的
+16. 点
+17. 电脑
+18. 电视
+19. 电影
+20. 东西
+21. 都
+22. 读
+23. 对不起
+24. 多
+25. 多少
+26. 儿子
+27. 二
+28. 饭馆
+29. 飞机
+30. 分钟
+31. 高兴
+32. 个
+33. 工作
+34. 狗
+35. 汉语
+36. 好
+37. 喝
+38. 和
+39. 很
+40. 后面
+41. 回
+42. 会
+43. 火车站
+44. 几
+45. 家
+46. 叫
+47. 今天
+48. 九
+49. 开
+50. 看
+51. 看见
+52. 块
+53. 来
+54. 老师
+55. 了
+56. 冷
+57. 里
+58. 零
+59. 六
+60. 妈妈
+61. 吗
+62. 买
+63. 猫
+64. 没
+65. 没关系
+66. 米饭
+67. 名字
+68. 明天
+69. 哪
+70. 那
+71. 呢
+72. 能
+73. 你
+74. 年
+75. 女儿
+76. 朋友
+77. 漂亮
+78. 苹果
+79. 七
+80. 前面
+81. 钱
+82. 请
+83. 去
+84. 热
+85. 人
+86. 认识
+87. 日
+88. 三
+89. 商店
+90. 上
+91. 上午
+92. 少
+93. 什么
+94. 十
+95. 时候
+96. 是
+97. 书
+98. 谁
+99. 水
+100. 水果
+101. 睡觉
+102. 说话
+103. 四
+104. 岁
+105. 他
+106. 她
+107. 太
+108. 天气
+109. 听
+110. 同学
+111. 喂
+112. 我
+113. 我们
+114. 五
+115. 喜欢
+116. 下
+117. 下午
+118. 下雨
+119. 先生
+120. 现在
+121. 想
+122. 小
+123. 小姐
+124. 些
+125. 写
+126. 谢谢
+127. 星期
+128. 学生
+129. 学习
+130. 学校
+131. 一
+132. 衣服
+133. 医生
+134. 医院
+135. 椅子
+136. 有
+137. 月
+138. 再见
+139. 在
+140. 怎么
+141. 怎么样
+142. 这
+143. 中国
+144. 中午
+145. 住
+146. 桌子
+147. 字
+148. 昨天
+149. 坐
+150. 做
+
+Total vocabulary: 150 words
+
+
+================================================================================
+
+                                 GRAMMAR POINTS                                 
+--------------------------------------------------------------------------------
+
+
+────────────────────────────────────────────────────────────────────────────────
+CATEGORY: Sentence Patterns
+────────────────────────────────────────────────────────────────────────────────
+
+1. Basic sentence order
+
+   Structures:
+   • Subject + Verb
+     You can form very simple sentences with just two words.
+   • Subject + Verb + Object
+     This is the same as in English (SVO word order).
+
+   Examples:
+   • 你们吃。
+     Nǐmen chī.
+     You eat.
+   • 他笑。
+     Tā xiào.
+     He laughs.
+   • 我读。
+     Wǒ dú.
+     I read.
+   • 你去。
+     Nǐ qù.
+     You go.
+   • 他们吃肉。
+     Tāmen chī ròu.
+     They eat meat.
+
+   Usage: In its most basic form, Chinese word order is very similar to English word order. Subject-Verb or Subject-Verb-Object patterns form the foundation of Chinese sentences....
+
+
+2. Connecting nouns with shi
+
+   Structures:
+   • The structure for connecting nouns with 是 (shì) is:
+     Noun 1 + 是 + Noun 2
+
+   Usage: The verb to be is not used in Chinese the same way as it is in English. In Chinese, 是 (shì) is for connecting nouns, and is generally not used with adjectives....
+
+
+3. Simple noun + adjective sentences
+
+   Structures:
+   • Noun + 很 + Adj.
+     Noun + 很 + Adj.
+
+   Usage: In English, nouns can be "linked" to adjectives and other nouns with the verb "to be." In Chinese, nouns are linked to other nouns in one way, but linked to adjectives in a completely different way. Nouns are linked to other nouns with 是 (shì). Nouns are linked to adjectives with 很 (hěn)....
+
+
+4. Expressing excessively with tai
+
+   Structures:
+   • 太 + Adj. + 了
+     太 + Adj. + 了
+
+   Usage: In Chinese, the simplest structure for expressing "too" in the sense of "excessively" is by using the word 太 (tài). Don't forget to also add 了 (le) after the adjective to keep your Chinese sounding natural....
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+CATEGORY: Time Words
+────────────────────────────────────────────────────────────────────────────────
+
+5. Time words and word order
+
+   Structures:
+   • Time words can appear in one of two positions in the sentence in Chinese: either at the beginning of the sentence (before the subject), or directly after the subject. The structures are:
+     Time + Subj. + Verb + Obj.
+
+   Usage: Remembering where to put the time words, such as "yesterday," "tomorrow," "this week," etc. in a sentence is really important in order to speak Chinese correctly. In Chinese you get two equally correct choices....
+
+
+6. Before a specific time with yiqian
+
+   Structures:
+   • Time / Verb + 以前 ，⋯⋯
+     Time / Verb + 以前 ，⋯⋯
+
+   Usage: As well as talking about the past in general, you can use 以前 (yǐqián) to talk about things that happened before a specific time....
+
+
+7. After a specific time with yihou
+
+   Structures:
+   • This grammar structure is similar to the English "after such-and-such, something happens." It's quite simple, all you have to do is put the "after" after the time words or time phrase.
+     Time / Verb + 以后, ....
+
+   Usage: Just as 以前 (yǐqián) can be used to describe the events before a specific time, 以后 (yǐhòu) can be used to describe the events after a specific time....
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+CATEGORY: Numbers and Measure Words
+────────────────────────────────────────────────────────────────────────────────
+
+8. Measure word ge
+
+   Structures:
+   • The general structure for 个 (gè) and measure words in general is:
+     Number + 个 + Noun
+   • Verb + 个 + Noun
+     Verb + 个 + Noun
+
+   Usage: 个 (gè) is the most commonly used measure word. It can be used in a pinch for any noun if you can't think of a more precise measure word. (Although you might not sound quite as smart, you'll still get your point across). Also, for many nouns, 个 (gè) is the only correct measure word....
+
+
+9. Age with sui
+
+   Structures:
+   • The structure for telling someone's age with 岁 (suì) is:
+     Subj. + Number + 岁
+   • The word for "half" in Chinese is 半 (bàn), and you simply add this after 岁 (suì).
+     Subj. + Number + 岁 + 半
+
+   Usage: Use 岁 (suì) to give a person's age, similar to how we say "years old" in English. There are a details that work differently from English, however....
+
+
+10. Structure of times (basic)
+
+   Structures:
+   • (Date and/or time of day +) x 点
+     (Date and/or time of day +) x 点
+
+   Usage: Time in Chinese, just like in English, is expressed by stating the hour first, and then the minute (big to small)....
+
+
+11. Structure of dates
+
+   Structures:
+   • Dates are arranged from largest unit to smallest: year, month, day.
+     x 年 + y 月 + z 日
+
+   Usage: Dates in Chinese follow the order "year, month, day." This is in keeping with the "from big to small" trend which pervades many facets of Chinese culture....
+
+
+12. Counting money
+
+   Structures:
+   • Subj. + 多少钱 ?
+     Subj. + 多少钱 ?
+   • Chinese has a specific structure for talking about quantities for money:
+     Number + 块 + Number + 毛
+
+   Usage: Cash is king, even though China is now crazy for mobile payments. Either way, though, mastering how to say quantities of money is vital!...
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+CATEGORY: Particles
+────────────────────────────────────────────────────────────────────────────────
+
+13. Questions with ne
+
+   Structures:
+   • Topic + 呢？
+     Ask 'what about...?' or 'how about...?' by adding 呢 (ne) after the topic.
+   • [Missing Person/Thing] + 呢？
+     Use 呢 (ne) alone to ask where someone or something is.
+
+   Examples:
+   • 你好吗？
+     Nǐ hǎo ma?
+     How are you?
+   • 我很好。你呢？
+     Wǒ hěn hǎo. Nǐ ne?
+     I'm fine. And you?
+   • 这个很好，那个呢？
+     Zhège hěn hǎo, nàge ne?
+     This one is good. What about that one?
+   • 我在家，你呢？
+     Wǒ zài jiā. Nǐ ne?
+     I'm at home. What about you?
+   • 你爸爸是上海人，你妈妈呢？
+     Nǐ bàba shì Shànghǎi rén, nǐ māma ne?
+     Your father is Shanghainese. And your mom?
+
+   Usage: The particle 呢 (ne) can be used to ask reciprocal questions, also known as 'bounce back' questions. It's a simple way to return a question after being asked it. 呢 (ne) can also be used alone to ask where someone or something is, when you expect the listener knows what you're talking about....
+
+
+14. Yes-no questions with ma
+
+   Structures:
+   • Statement + 吗？
+     Convert any statement into a yes/no question by adding 吗 (ma).
+
+   Examples:
+   • 你喜欢咖啡吗？
+     Nǐ xǐhuan kāfēi ma?
+     Do you like coffee?
+   • 你是大学生吗？
+     Nǐ shì dàxuéshēng ma?
+     Are you a college student?
+   • 他是老板吗？
+     Tā shì lǎobǎn ma?
+     Is he the boss?
+   • 你喜欢她吗？
+     Nǐ xǐhuan tā ma?
+     Do you like her?
+   • 你想家吗？
+     Nǐ xiǎng jiā ma?
+     Do you miss home?
+
+   Usage: The question particle 吗 (ma) is a simple way to form questions in Chinese. By placing 吗 (ma) on the end of a statement, you convert it into a yes/no question. You could think of 吗 (ma) as being like a question mark you say out loud. Important: Do not add 吗 (ma) to a sentence that's already a questio...
+
+
+15. Expressing possession with de
+
+   Structures:
+   • Noun 1 + 的 + Noun 2
+     Noun 1 + 的 + Noun 2
+
+   Usage: In Chinese, possession is marked with the particle 的 (de), placed after the "owner" noun or noun phrase. This particle works in a similar way to apostrophe-"s" in English, but is used much more broadly in Chinese. This article highlights one of its simplest and most common usages....
+
+
+16. Expressing completion with le
+
+   Structures:
+   • Subj. + Verb + 了
+     Subj. + Verb + 了
+   • Subj. + 来 / 去 + Place + Verb / [Verb Phrase] + 了
+     Subj. + 来 / 去 + Place + Verb / [Verb Phrase] + 了
+
+   Usage: The particle 了 (le) has a lot of uses. One of the most common is to express the completion of an action. This is called aspect, which is not the same as tense. Tense is about when an action happens: past, present or future. With regards to 了 (le), aspect is about whether the action is complete in a ...
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+CATEGORY: Adverbs
+────────────────────────────────────────────────────────────────────────────────
+
+17. Standard negation with bu
+
+   Structures:
+   • Subject + 不 + Verb + Object
+     The standard way to negate verbs in Chinese is with 不 (bù).
+   • Subject + 不 + Adjective
+     Adjectives are negated the same way as verbs.
+
+   Examples:
+   • 他们不是坏孩子。
+     Tāmen bù shì huài háizi.
+     They are not bad kids.
+   • 我们不喝酒。
+     Wǒmen bù hējiǔ.
+     We don't drink alcohol.
+   • 我今天不想工作。
+     Wǒ jīntiān bù xiǎng gōngzuò.
+     I don't want to work today.
+   • 你不喜欢我吗？
+     Nǐ bù xǐhuan wǒ ma?
+     Do you not like me?
+   • 我不饿。
+     Wǒ bù è.
+     I'm not hungry.
+
+   Usage: 不 (bù) is generally used to negate a verb in the present or future, or to talk about what you do not do, as a habit. Almost all verbs can be negated with 不 (bù) unless you're talking about the past. The only verb that can never be negated with 不 (bù) is 有 (yǒu)....
+
+
+18. The also adverb ye
+
+   Structures:
+   • Since it is an adverb, 也 (yě) is inserted after the subject, before the verb or verb phrase.
+     Subj. + 也 + Verb / [Verb Phrase]
+   • The correct structure uses the verb 是 (shì):
+     The "me too" structure works with other subjects, as well. But for these simple examples, we'll stick to the classic 我 (wǒ) subject.
+
+   Usage: The English adverb "too" or "also" is expressed in Chinese as 也 (yě). In Chinese, it always needs to come before the verb (or adjective)....
+
+
+19. The all adverb dou
+
+   Structures:
+   • Subject + 都 + Verb Phrase
+     都 (dōu) is used to express 'all' and appears after the subject.
+
+   Examples:
+   • 你们都认识John吗？
+     Nǐmen dōu rènshi John ma?
+     Do you all know John?
+   • 他们都在上海。
+     Tāmen dōu zài Shànghǎi.
+     They are all in Shanghai.
+   • 明天我们都可以去。
+     Míngtiān wǒmen dōu kěyǐ qù.
+     Tomorrow we all can go.
+   • 我们两个都爱你。
+     Wǒmen liǎng gè dōu ài nǐ.
+     The two of us both love you.
+   • 我和我太太都不吃肉。
+     Wǒ hé wǒ tàitai dōu bù chī ròu.
+     Neither my wife nor I eat meat.
+
+   Usage: The adverb 都 (dōu) is used to express 'all' in Chinese. It appears after the subject and before the verb. A common mistake is to put 都 (dōu) at the beginning of the sentence. Chinese doesn't normally use a special word for 'both' like English does - it just uses 都 (dōu). For negative cases with two ...
+
+
+20. Negation of you with mei
+
+   Structures:
+   • Nearly all verbs can be negated with 不 (bù). The verb 有 (yǒu) is an important exception to this rule, and must be negated with 没 (méi).
+     没 + 有 (+ Obj.)
+
+   Usage: The verb 有 (yǒu) is negated differently from ordinary verbs. Rather than placing 不 (bù) before it as with other verbs, you must use 没 (méi) to negate the verb 有 (yǒu)....
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+CATEGORY: Verbs
+────────────────────────────────────────────────────────────────────────────────
+
+21. Expressing actions in progress with zai
+
+   Structures:
+   • Subj. + 在 + Verb + Obj.
+     Subj. + 在 + Verb + Obj.
+
+   Usage: 在 (zài) and 正在 (zhèngzài) can be used as auxiliary verbs to express that an action is ongoing or in progress. This is often the equivalent of present continuous in English, which is how we express that an activity is happening now....
+
+
+22. Expressing existence with you
+
+   Structures:
+   • Literally, this structure expresses that a place "has" a thing, which is to say, that thing is in the place.
+     Place + 有 + Obj.
+
+   Usage: The verb 有 (yǒu), which means "to have," can also be used to express existence. This is similar to saying "there is" or "there are" in English....
+
+
+23. Using the verb jiao
+
+   Structures:
+   • The verb 叫 (jiào) means both "to call" and "to be called." It's an easy way to give names, using the following structure:
+     Subj. + 叫 + [Name]
+
+   Usage: The verb 叫 (jiào) is used to indicate what someone or something is called, or what someone or something's name is. Its usage can seem a little weird to beginners, so it gets its own grammar point....
+
+
+24. Polite requests with qing
+
+   Structures:
+   • 请 (+ 你) + Verb Phrase
+     请 (+ 你) + Verb Phrase
+
+   Usage: To be more polite in English, we add the word "please" onto our requests. In Chinese, the word 请 (qǐng) serves the same purpose....
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+CATEGORY: Auxiliary Verbs
+────────────────────────────────────────────────────────────────────────────────
+
+25. Expressing will with hui
+
+   Structures:
+   • As well as expressing a learned skill, 会 (huì) can also be used to indicate that something will happen or that someone will do something.
+     Subj. + 会 + Verb + Obj.
+   • Subj. + 不 + 会 + Verb + Obj.
+     Subj. + 不 + 会 + Verb + Obj.
+
+   Usage: 会 (huì) has multiple uses, but in this context, it is being used to express the possibility of an action happening in the future....
+
+
+26. Expressing would like to with xiang
+
+   Structures:
+   • The verb 想 (xiǎng) can be used to express "would like to." In this case it's an auxiliary verb. The structure is:
+     Subj. + 想 + Verb (+ Obj.)
+   • Subj. + 不 + 想 + Verb + Obj.
+     Subj. + 不 + 想 + Verb + Obj.
+
+   Usage: If you want to express something that you "would like to do," 想 (xiǎng) will be a very helpful auxiliary verb to know. Although similar to 要 (yào), 想 (xiǎng) will give you another more tactful option when you want to articulate a desire....
+
+
+27. Expressing ability or possibility with neng
+
+   Structures:
+   • The structure to use 能 (néng) to express "ability" is:
+     Subj. + 能 + Verb + Obj.
+   • The structure to use 能 (néng) to express possibility is exactly the same:
+     Subj. + 能 + Verb + Obj.
+
+   Usage: 能 (néng) is one of several Chinese words that is normally translated as "can" in English. However, 能 (néng) is used to emphasize one's ability or the possibility of something happening....
+
+
+
+
+Total grammar points: 27
+
+================================================================================

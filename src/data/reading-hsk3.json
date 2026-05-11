@@ -1,0 +1,677 @@
+{
+  "level": "HSK 3",
+  "dialogues": [
+    {
+      "id": "d1",
+      "title": "参加会议",
+      "lines": [
+        {
+          "speaker": "A",
+          "chinese": "明天下午的会议你参加吗？",
+          "pinyin": "Míngtiān xiàwǔ de huìyì nǐ cānjiā ma?",
+          "english": "Are you attending tomorrow afternoon's meeting?"
+        },
+        {
+          "speaker": "B",
+          "chinese": "当然参加。这个会议非常重要。",
+          "pinyin": "Dāngrán cānjiā. Zhège huìyì fēicháng zhòngyào.",
+          "english": "Of course. This meeting is very important."
+        },
+        {
+          "speaker": "A",
+          "chinese": "会议在办公室还是会议室？",
+          "pinyin": "Huìyì zài bàngōngshì háishi huìyìshì?",
+          "english": "Is the meeting in the office or the meeting room?"
+        },
+        {
+          "speaker": "B",
+          "chinese": "在三楼的会议室。下午两点开始。",
+          "pinyin": "Zài sān lóu de huìyìshì. Xiàwǔ liǎng diǎn kāishǐ.",
+          "english": "In the meeting room on the third floor. It starts at 2 PM."
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "title": "搬家",
+      "lines": [
+        {
+          "speaker": "A",
+          "chinese": "听说你要搬家了？",
+          "pinyin": "Tīngshuō nǐ yào bānjiā le?",
+          "english": "I heard you're moving?"
+        },
+        {
+          "speaker": "B",
+          "chinese": "是的。我找到了一个更好的地方。",
+          "pinyin": "Shì de. Wǒ zhǎodào le yī ge gèng hǎo de dìfang.",
+          "english": "Yes. I found a better place."
+        },
+        {
+          "speaker": "A",
+          "chinese": "新房子离公司近吗？",
+          "pinyin": "Xīn fángzi lí gōngsī jìn ma?",
+          "english": "Is the new house close to the company?"
+        },
+        {
+          "speaker": "B",
+          "chinese": "比较近。坐地铁只要十五分钟。环境也很安静。",
+          "pinyin": "Bǐjiào jìn. Zuò dìtiě zhǐyào shíwǔ fēnzhōng. Huánjìng yě hěn ānjìng.",
+          "english": "Pretty close. It only takes fifteen minutes by subway. The environment is also very quiet."
+        }
+      ]
+    },
+    {
+      "id": "d3",
+      "title": "在超市",
+      "lines": [
+        {
+          "speaker": "A",
+          "chinese": "你经常来这个超市吗？",
+          "pinyin": "Nǐ jīngcháng lái zhège chāoshì ma?",
+          "english": "Do you often come to this supermarket?"
+        },
+        {
+          "speaker": "B",
+          "chinese": "是的。这里很方便，东西也便宜。",
+          "pinyin": "Shì de. Zhèlǐ hěn fāngbiàn, dōngxi yě piányi.",
+          "english": "Yes. It's very convenient here, and things are cheap."
+        },
+        {
+          "speaker": "A",
+          "chinese": "水果在几楼？",
+          "pinyin": "Shuǐguǒ zài jǐ lóu?",
+          "english": "What floor is the fruit on?"
+        },
+        {
+          "speaker": "B",
+          "chinese": "一楼。我带你去吧。",
+          "pinyin": "Yī lóu. Wǒ dài nǐ qù ba.",
+          "english": "First floor. Let me take you there."
+        }
+      ]
+    },
+    {
+      "id": "d4",
+      "title": "谈爱好",
+      "lines": [
+        {
+          "speaker": "A",
+          "chinese": "你有什么爱好？",
+          "pinyin": "Nǐ yǒu shénme àihào?",
+          "english": "What hobbies do you have?"
+        },
+        {
+          "speaker": "B",
+          "chinese": "我喜欢画画儿。周末我常常去公园画画儿。",
+          "pinyin": "Wǒ xǐhuan huà huàr. Zhōumò wǒ chángcháng qù gōngyuán huà huàr.",
+          "english": "I like painting. On weekends I often go to the park to paint."
+        },
+        {
+          "speaker": "A",
+          "chinese": "真有意思！我也想学画画儿。",
+          "pinyin": "Zhēn yǒu yìsi! Wǒ yě xiǎng xué huà huàr.",
+          "english": "That's really interesting! I also want to learn to paint."
+        },
+        {
+          "speaker": "B",
+          "chinese": "那下次我们一起去吧。我可以教你。",
+          "pinyin": "Nà xià cì wǒmen yīqǐ qù ba. Wǒ kěyǐ jiāo nǐ.",
+          "english": "Then let's go together next time. I can teach you."
+        }
+      ]
+    },
+    {
+      "id": "d5",
+      "title": "看病",
+      "lines": [
+        {
+          "speaker": "A",
+          "chinese": "你怎么了？脸色不太好。",
+          "pinyin": "Nǐ zěnme le? Liǎnsè bú tài hǎo.",
+          "english": "What's wrong? Your complexion doesn't look good."
+        },
+        {
+          "speaker": "B",
+          "chinese": "我发烧了，还感冒了。",
+          "pinyin": "Wǒ fāshāo le, hái gǎnmào le.",
+          "english": "I have a fever and caught a cold."
+        },
+        {
+          "speaker": "A",
+          "chinese": "那你得赶快去医院检查一下。",
+          "pinyin": "Nà nǐ děi gǎnkuài qù yīyuàn jiǎnchá yīxià.",
+          "english": "Then you should go to the hospital for a checkup right away."
+        },
+        {
+          "speaker": "B",
+          "chinese": "好的。我马上就去。",
+          "pinyin": "Hǎo de. Wǒ mǎshàng jiù qù.",
+          "english": "Okay. I'll go right away."
+        }
+      ]
+    },
+    {
+      "id": "d6",
+      "title": "讨论作业",
+      "lines": [
+        {
+          "speaker": "A",
+          "chinese": "今天的作业你做完了吗？",
+          "pinyin": "Jīntiān de zuòyè nǐ zuò wán le ma?",
+          "english": "Did you finish today's homework?"
+        },
+        {
+          "speaker": "B",
+          "chinese": "还没有。这个题太难了，我不明白。",
+          "pinyin": "Hái méiyǒu. Zhège tí tài nán le, wǒ bù míngbai.",
+          "english": "Not yet. This problem is too difficult, I don't understand."
+        },
+        {
+          "speaker": "A",
+          "chinese": "别担心。我们可以一起讨论。",
+          "pinyin": "Bié dānxīn. Wǒmen kěyǐ yīqǐ tǎolùn.",
+          "english": "Don't worry. We can discuss it together."
+        },
+        {
+          "speaker": "B",
+          "chinese": "太好了！谢谢你的帮忙。",
+          "pinyin": "Tài hǎo le! Xièxie nǐ de bāngmáng.",
+          "english": "Great! Thank you for your help."
+        }
+      ]
+    },
+    {
+      "id": "d7",
+      "title": "去旅行",
+      "lines": [
+        {
+          "speaker": "A",
+          "chinese": "你决定去哪个城市旅行了吗？",
+          "pinyin": "Nǐ juédìng qù nǎge chéngshì lǚxíng le ma?",
+          "english": "Have you decided which city to travel to?"
+        },
+        {
+          "speaker": "B",
+          "chinese": "我打算去南方的一个城市。",
+          "pinyin": "Wǒ dǎsuàn qù nánfāng de yī ge chéngshì.",
+          "english": "I plan to go to a city in the south."
+        },
+        {
+          "speaker": "A",
+          "chinese": "那里的天气怎么样？",
+          "pinyin": "Nàlǐ de tiānqì zěnmeyàng?",
+          "english": "How's the weather there?"
+        },
+        {
+          "speaker": "B",
+          "chinese": "现在是春天，天气很舒服。不冷也不热。",
+          "pinyin": "Xiànzài shì chūntiān, tiānqì hěn shūfu. Bù lěng yě bú rè.",
+          "english": "It's spring now, the weather is very comfortable. Not cold and not hot."
+        }
+      ]
+    },
+    {
+      "id": "d8",
+      "title": "学做菜",
+      "lines": [
+        {
+          "speaker": "A",
+          "chinese": "你会做菜吗？",
+          "pinyin": "Nǐ huì zuò cài ma?",
+          "english": "Can you cook?"
+        },
+        {
+          "speaker": "B",
+          "chinese": "会一点儿。但是做得不太好。",
+          "pinyin": "Huì yīdiǎnr. Dànshì zuò de bú tài hǎo.",
+          "english": "A little bit. But I don't cook very well."
+        },
+        {
+          "speaker": "A",
+          "chinese": "没关系。我教你几个简单的菜吧。",
+          "pinyin": "Méi guānxi. Wǒ jiāo nǐ jǐ ge jiǎndān de cài ba.",
+          "english": "It's okay. Let me teach you a few simple dishes."
+        },
+        {
+          "speaker": "B",
+          "chinese": "太好了！我一直想学做菜。",
+          "pinyin": "Tài hǎo le! Wǒ yīzhí xiǎng xué zuò cài.",
+          "english": "Great! I've always wanted to learn to cook."
+        }
+      ]
+    },
+    {
+      "id": "d9",
+      "title": "借东西",
+      "lines": [
+        {
+          "speaker": "A",
+          "chinese": "我可以借你的词典用一下吗？",
+          "pinyin": "Wǒ kěyǐ jiè nǐ de cídiǎn yòng yīxià ma?",
+          "english": "Can I borrow your dictionary?"
+        },
+        {
+          "speaker": "B",
+          "chinese": "当然可以。在我的桌子上。",
+          "pinyin": "Dāngrán kěyǐ. Zài wǒ de zhuōzi shàng.",
+          "english": "Of course. It's on my desk."
+        },
+        {
+          "speaker": "A",
+          "chinese": "谢谢！我明天就还给你。",
+          "pinyin": "Xièxie! Wǒ míngtiān jiù huán gěi nǐ.",
+          "english": "Thank you! I'll return it to you tomorrow."
+        },
+        {
+          "speaker": "B",
+          "chinese": "不着急。你慢慢用吧。",
+          "pinyin": "Bù zháojí. Nǐ mànman yòng ba.",
+          "english": "No rush. Take your time using it."
+        }
+      ]
+    },
+    {
+      "id": "d10",
+      "title": "谈比赛",
+      "lines": [
+        {
+          "speaker": "A",
+          "chinese": "明天的篮球比赛你去看吗？",
+          "pinyin": "Míngtiān de lánqiú bǐsài nǐ qù kàn ma?",
+          "english": "Are you going to watch tomorrow's basketball game?"
+        },
+        {
+          "speaker": "B",
+          "chinese": "当然去！我们班的同学都会去。",
+          "pinyin": "Dāngrán qù! Wǒmen bān de tóngxué dōu huì qù.",
+          "english": "Of course! All our classmates will go."
+        },
+        {
+          "speaker": "A",
+          "chinese": "比赛几点开始？",
+          "pinyin": "Bǐsài jǐ diǎn kāishǐ?",
+          "english": "What time does the game start?"
+        },
+        {
+          "speaker": "B",
+          "chinese": "下午三点。我们两点半在学校门口见面吧。",
+          "pinyin": "Xiàwǔ sān diǎn. Wǒmen liǎng diǎn bàn zài xuéxiào ménkǒu jiànmiàn ba.",
+          "english": "3 PM. Let's meet at the school gate at 2:30."
+        }
+      ]
+    },
+    {
+      "id": "d11",
+      "title": "买宾馆",
+      "lines": [
+        {
+          "speaker": "A",
+          "chinese": "你好，我想订一个房间。",
+          "pinyin": "Nǐ hǎo, wǒ xiǎng dìng yī ge fángjiān.",
+          "english": "Hello, I'd like to book a room."
+        },
+        {
+          "speaker": "B",
+          "chinese": "住几天？",
+          "pinyin": "Zhù jǐ tiān?",
+          "english": "How many days?"
+        },
+        {
+          "speaker": "A",
+          "chinese": "三天。房间里有空调和冰箱吗？",
+          "pinyin": "Sān tiān. Fángjiān lǐ yǒu kōngtiáo hé bīngxiāng ma?",
+          "english": "Three days. Does the room have air conditioning and a refrigerator?"
+        },
+        {
+          "speaker": "B",
+          "chinese": "有的。还有电梯。很方便。",
+          "pinyin": "Yǒu de. Hái yǒu diàntī. Hěn fāngbiàn.",
+          "english": "Yes. There's also an elevator. Very convenient."
+        }
+      ]
+    },
+    {
+      "id": "d12",
+      "title": "过生日",
+      "lines": [
+        {
+          "speaker": "A",
+          "chinese": "下星期是我的生日。你能来吗？",
+          "pinyin": "Xià xīngqī shì wǒ de shēngrì. Nǐ néng lái ma?",
+          "english": "Next week is my birthday. Can you come?"
+        },
+        {
+          "speaker": "B",
+          "chinese": "当然！我给你准备一个礼物。",
+          "pinyin": "Dāngrán! Wǒ gěi nǐ zhǔnbèi yī ge lǐwù.",
+          "english": "Of course! I'll prepare a gift for you."
+        },
+        {
+          "speaker": "A",
+          "chinese": "太好了！我们会准备蛋糕和很多好吃的。",
+          "pinyin": "Tài hǎo le! Wǒmen huì zhǔnbèi dàngāo hé hěn duō hǎochī de.",
+          "english": "Great! We'll prepare cake and lots of delicious food."
+        },
+        {
+          "speaker": "B",
+          "chinese": "我很期待。一定会很热闹。",
+          "pinyin": "Wǒ hěn qídài. Yīdìng huì hěn rènao.",
+          "english": "I'm looking forward to it. It will definitely be lively."
+        }
+      ]
+    },
+    {
+      "id": "d13",
+      "title": "谈季节",
+      "lines": [
+        {
+          "speaker": "A",
+          "chinese": "你最喜欢哪个季节？",
+          "pinyin": "Nǐ zuì xǐhuan nǎge jìjié?",
+          "english": "Which season do you like most?"
+        },
+        {
+          "speaker": "B",
+          "chinese": "我喜欢秋天。秋天的天气很舒服。",
+          "pinyin": "Wǒ xǐhuan qiūtiān. Qiūtiān de tiānqì hěn shūfu.",
+          "english": "I like autumn. The weather in autumn is very comfortable."
+        },
+        {
+          "speaker": "A",
+          "chinese": "我也喜欢秋天。不像夏天那么热，也不像冬天那么冷。",
+          "pinyin": "Wǒ yě xǐhuan qiūtiān. Bú xiàng xiàtiān nàme rè, yě bú xiàng dōngtiān nàme lěng.",
+          "english": "I also like autumn. It's not as hot as summer, and not as cold as winter."
+        },
+        {
+          "speaker": "B",
+          "chinese": "对。而且秋天的水果也很多。",
+          "pinyin": "Duì. Érqiě qiūtiān de shuǐguǒ yě hěn duō.",
+          "english": "Right. And there are also many fruits in autumn."
+        }
+      ]
+    },
+    {
+      "id": "d14",
+      "title": "锻炼身体",
+      "lines": [
+        {
+          "speaker": "A",
+          "chinese": "你每天都锻炼吗？",
+          "pinyin": "Nǐ měitiān dōu duànliàn ma?",
+          "english": "Do you exercise every day?"
+        },
+        {
+          "speaker": "B",
+          "chinese": "是的。我觉得锻炼对健康很重要。",
+          "pinyin": "Shì de. Wǒ juéde duànliàn duì jiànkāng hěn zhòngyào.",
+          "english": "Yes. I think exercise is very important for health."
+        },
+        {
+          "speaker": "A",
+          "chinese": "你一般做什么运动？",
+          "pinyin": "Nǐ yībān zuò shénme yùndòng?",
+          "english": "What exercise do you usually do?"
+        },
+        {
+          "speaker": "B",
+          "chinese": "我喜欢跑步和爬山。周末有时候还骑自行车。",
+          "pinyin": "Wǒ xǐhuan pǎobù hé páshān. Zhōumò yǒu shíhou hái qí zìxíngchē.",
+          "english": "I like running and climbing mountains. On weekends I sometimes also ride a bicycle."
+        }
+      ]
+    },
+    {
+      "id": "d15",
+      "title": "谈经历",
+      "lines": [
+        {
+          "speaker": "A",
+          "chinese": "你去过北方吗？",
+          "pinyin": "Nǐ qùguo běifāng ma?",
+          "english": "Have you been to the north?"
+        },
+        {
+          "speaker": "B",
+          "chinese": "去过。去年冬天我去了北京。",
+          "pinyin": "Qùguo. Qùnián dōngtiān wǒ qù le Běijīng.",
+          "english": "Yes. Last winter I went to Beijing."
+        },
+        {
+          "speaker": "A",
+          "chinese": "那里冷吗？",
+          "pinyin": "Nàlǐ lěng ma?",
+          "english": "Was it cold there?"
+        },
+        {
+          "speaker": "B",
+          "chinese": "非常冷！但是我看到了雪，觉得很漂亮。",
+          "pinyin": "Fēicháng lěng! Dànshì wǒ kàndào le xuě, juéde hěn piàoliang.",
+          "english": "Very cold! But I saw snow and thought it was beautiful."
+        }
+      ]
+    },
+    {
+      "id": "d16",
+      "title": "找工作",
+      "lines": [
+        {
+          "speaker": "A",
+          "chinese": "听说你在找工作？",
+          "pinyin": "Tīngshuō nǐ zài zhǎo gōngzuò?",
+          "english": "I heard you're looking for a job?"
+        },
+        {
+          "speaker": "B",
+          "chinese": "是的。我想找一份适合我的工作。",
+          "pinyin": "Shì de. Wǒ xiǎng zhǎo yī fèn shìhé wǒ de gōngzuò.",
+          "english": "Yes. I want to find a job that suits me."
+        },
+        {
+          "speaker": "A",
+          "chinese": "你希望在什么样的公司工作？",
+          "pinyin": "Nǐ xīwàng zài shénme yàng de gōngsī gōngzuò?",
+          "english": "What kind of company do you hope to work at?"
+        },
+        {
+          "speaker": "B",
+          "chinese": "我希望能找到一个离家近的公司。这样比较方便。",
+          "pinyin": "Wǒ xīwàng néng zhǎodào yī ge lí jiā jìn de gōngsī. Zhèyàng bǐjiào fāngbiàn.",
+          "english": "I hope to find a company close to home. That way it's more convenient."
+        }
+      ]
+    },
+    {
+      "id": "d17",
+      "title": "换东西",
+      "lines": [
+        {
+          "speaker": "A",
+          "chinese": "你好，我想换一件衣服。",
+          "pinyin": "Nǐ hǎo, wǒ xiǎng huàn yī jiàn yīfu.",
+          "english": "Hello, I'd like to exchange a piece of clothing."
+        },
+        {
+          "speaker": "B",
+          "chinese": "有什么问题吗？",
+          "pinyin": "Yǒu shénme wèntí ma?",
+          "english": "Is there a problem?"
+        },
+        {
+          "speaker": "A",
+          "chinese": "颜色不太合适。我想换一件蓝色的。",
+          "pinyin": "Yánsè bú tài héshì. Wǒ xiǎng huàn yī jiàn lánsè de.",
+          "english": "The color isn't quite suitable. I'd like to exchange it for a blue one."
+        },
+        {
+          "speaker": "B",
+          "chinese": "好的，没问题。请跟我来。",
+          "pinyin": "Hǎo de, méi wèntí. Qǐng gēn wǒ lái.",
+          "english": "Okay, no problem. Please follow me."
+        }
+      ]
+    },
+    {
+      "id": "d18",
+      "title": "谈动物",
+      "lines": [
+        {
+          "speaker": "A",
+          "chinese": "你喜欢什么动物？",
+          "pinyin": "Nǐ xǐhuan shénme dòngwù?",
+          "english": "What animals do you like?"
+        },
+        {
+          "speaker": "B",
+          "chinese": "我喜欢马。马跑得很快，也很聪明。",
+          "pinyin": "Wǒ xǐhuan mǎ. Mǎ pǎo de hěn kuài, yě hěn cōngming.",
+          "english": "I like horses. Horses run fast and are also very smart."
+        },
+        {
+          "speaker": "A",
+          "chinese": "我也喜欢马。我还喜欢鸟，觉得它们很可爱。",
+          "pinyin": "Wǒ yě xǐhuan mǎ. Wǒ hái xǐhuan niǎo, juéde tāmen hěn kě'ài.",
+          "english": "I also like horses. I also like birds, I think they're very cute."
+        },
+        {
+          "speaker": "B",
+          "chinese": "是的。大自然里有很多有意思的动物。",
+          "pinyin": "Shì de. Dà zìrán lǐ yǒu hěn duō yǒu yìsi de dòngwù.",
+          "english": "Yes. There are many interesting animals in nature."
+        }
+      ]
+    },
+    {
+      "id": "d19",
+      "title": "讲故事",
+      "lines": [
+        {
+          "speaker": "A",
+          "chinese": "奶奶，给我们讲个故事吧！",
+          "pinyin": "Nǎinai, gěi wǒmen jiǎng ge gùshi ba!",
+          "english": "Grandma, tell us a story!"
+        },
+        {
+          "speaker": "B",
+          "chinese": "好啊。我给你们讲一个关于小鸟的故事。",
+          "pinyin": "Hǎo a. Wǒ gěi nǐmen jiǎng yī ge guānyú xiǎo niǎo de gùshi.",
+          "english": "Okay. I'll tell you a story about a little bird."
+        },
+        {
+          "speaker": "A",
+          "chinese": "太好了！我们都很喜欢听故事。",
+          "pinyin": "Tài hǎo le! Wǒmen dōu hěn xǐhuan tīng gùshi.",
+          "english": "Great! We all love listening to stories."
+        },
+        {
+          "speaker": "B",
+          "chinese": "从前，有一只小鸟住在花园里......",
+          "pinyin": "Cóngqián, yǒu yī zhī xiǎo niǎo zhù zài huāyuán lǐ......",
+          "english": "Once upon a time, there was a little bird living in a garden......"
+        }
+      ]
+    },
+    {
+      "id": "d20",
+      "title": "结婚",
+      "lines": [
+        {
+          "speaker": "A",
+          "chinese": "听说你下个月要结婚了？",
+          "pinyin": "Tīngshuō nǐ xià ge yuè yào jiéhūn le?",
+          "english": "I heard you're getting married next month?"
+        },
+        {
+          "speaker": "B",
+          "chinese": "是的。我们已经准备了很久了。",
+          "pinyin": "Shì de. Wǒmen yǐjīng zhǔnbèi le hěn jiǔ le.",
+          "english": "Yes. We've been preparing for a long time."
+        },
+        {
+          "speaker": "A",
+          "chinese": "祝贺你们！你们会在哪里举行婚礼？",
+          "pinyin": "Zhùhè nǐmen! Nǐmen huì zài nǎlǐ jǔxíng hūnlǐ?",
+          "english": "Congratulations! Where will you hold the wedding?"
+        },
+        {
+          "speaker": "B",
+          "chinese": "在一个宾馆。到时候一定要来啊！",
+          "pinyin": "Zài yī ge bīnguǎn. Dào shíhou yīdìng yào lái a!",
+          "english": "At a hotel. You must come when the time comes!"
+        }
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "id": "s1",
+      "title": "搬到新家",
+      "chinese": "上个月我搬家了。新房子在城市的东边，离我工作的公司比较近。房子有三个房间：一个卧室、一个厨房和一个客厅。虽然房子不太大，但是环境很安静。附近有超市、公园和地铁站，非常方便。房间里有空调和冰箱。我每天都打扫房间，把东西放得整整齐齐。我很满意我的新家。",
+      "pinyin": "Shàng ge yuè wǒ bānjiā le. Xīn fángzi zài chéngshì de dōngbian, lí wǒ gōngzuò de gōngsī bǐjiào jìn. Fángzi yǒu sān ge fángjiān: yī ge wòshì, yī ge chúfáng hé yī ge kètīng. Suīrán fángzi bú tài dà, dànshì huánjìng hěn ānjìng. Fùjìn yǒu chāoshì, gōngyuán hé dìtiě zhàn, fēicháng fāngbiàn. Fángjiān lǐ yǒu kōngtiáo hé bīngxiāng. Wǒ měitiān dōu dǎsǎo fángjiān, bǎ dōngxi fàng de zhěngzhěng qíqí. Wǒ hěn mǎnyì wǒ de xīn jiā.",
+      "english": "I moved last month. The new house is in the east of the city, quite close to the company where I work. The house has three rooms: a bedroom, a kitchen, and a living room. Although the house isn't very big, the environment is very quiet. Nearby there's a supermarket, park, and subway station, very convenient. The room has air conditioning and a refrigerator. I clean the room every day and keep things neat and tidy. I'm very satisfied with my new home."
+    },
+    {
+      "id": "s2",
+      "title": "学习汉语的经历",
+      "chinese": "我从两年前开始学习汉语。刚开始的时候觉得很难，因为汉字太多了，而且发音也不容易。但是我的老师很热情，经常帮助我。我每天都努力学习，记生词，练习写汉字，听录音。现在我已经能说一些简单的句子了。我觉得汉语越来越有意思。我的目标是能跟中国人流利地交流。我相信只要继续努力，一定能学好汉语。",
+      "pinyin": "Wǒ cóng liǎng nián qián kāishǐ xuéxí Hànyǔ. Gāng kāishǐ de shíhou juéde hěn nán, yīnwèi Hànzì tài duō le, érqiě fāyīn yě bù róngyì. Dànshì wǒ de lǎoshī hěn rèqíng, jīngcháng bāngzhù wǒ. Wǒ měitiān dōu nǔlì xuéxí, jì shēngcí, liànxí xiě Hànzì, tīng lùyīn. Xiànzài wǒ yǐjīng néng shuō yīxiē jiǎndān de jùzi le. Wǒ juéde Hànyǔ yuè lái yuè yǒu yìsi. Wǒ de mùbiāo shì néng gēn Zhōngguó rén liúlì de jiāoliú. Wǒ xiāngxìn zhǐyào jìxù nǔlì, yīdìng néng xué hǎo Hànyǔ.",
+      "english": "I started learning Chinese two years ago. At first I found it very difficult because there are too many Chinese characters and pronunciation isn't easy either. But my teacher is very enthusiastic and often helps me. I study hard every day, memorizing new words, practicing writing characters, and listening to recordings. Now I can already speak some simple sentences. I find Chinese more and more interesting. My goal is to be able to communicate fluently with Chinese people. I believe that as long as I continue to work hard, I can definitely learn Chinese well."
+    },
+    {
+      "id": "s3",
+      "title": "我的爱好",
+      "chinese": "我有很多爱好。我最喜欢画画儿。每个周末，我都会去附近的公园画画儿。公园里有美丽的花园、绿色的草地和高大的树。有时候我画风景，有时候我画动物。我觉得画画儿让我很放松。除了画画儿，我还喜欢听音乐和看书。晚上的时候，我常常在家听音乐。我认为这些爱好让我的生活更加丰富多彩。",
+      "pinyin": "Wǒ yǒu hěn duō àihào. Wǒ zuì xǐhuan huà huàr. Měi ge zhōumò, wǒ dōu huì qù fùjìn de gōngyuán huà huàr. Gōngyuán lǐ yǒu měilì de huāyuán, lǜsè de cǎodì hé gāodà de shù. Yǒu shíhou wǒ huà fēngjǐng, yǒu shíhou wǒ huà dòngwù. Wǒ juéde huà huàr ràng wǒ hěn fàngsōng. Chúle huà huàr, wǒ hái xǐhuan tīng yīnyuè hé kàn shū. Wǎnshàng de shíhou, wǒ chángcháng zài jiā tīng yīnyuè. Wǒ rènwéi zhèxiē àihào ràng wǒ de shēnghuó gèngjiā fēngfù duōcǎi.",
+      "english": "I have many hobbies. I like painting the most. Every weekend, I go to the nearby park to paint. In the park there is a beautiful garden, green grass, and tall trees. Sometimes I paint scenery, sometimes I paint animals. I think painting makes me very relaxed. Besides painting, I also like listening to music and reading books. In the evening, I often listen to music at home. I think these hobbies make my life more rich and colorful."
+    },
+    {
+      "id": "s4",
+      "title": "四个季节",
+      "chinese": "我住的城市有明显的四个季节。春天的时候，天气变暖和了，花园里的花都开了，非常漂亮。夏天很热，我常常去游泳。秋天是我最喜欢的季节。天气不冷也不热，树叶变成了黄色和红色，景色很美。而且秋天有很多水果，比如葡萄和苹果。冬天很冷，有时候会下雪。虽然冷，但是我喜欢看雪。每个季节都有自己的特点，都很有意思。",
+      "pinyin": "Wǒ zhù de chéngshì yǒu míngxiǎn de sì ge jìjié. Chūntiān de shíhou, tiānqì biàn nuǎnhuo le, huāyuán lǐ de huā dōu kāi le, fēicháng piàoliang. Xiàtiān hěn rè, wǒ chángcháng qù yóuyǒng. Qiūtiān shì wǒ zuì xǐhuan de jìjié. Tiānqì bù lěng yě bú rè, shùyè biànchéng le huángsè hé hóngsè, jǐngsè hěn měi. Érqiě qiūtiān yǒu hěn duō shuǐguǒ, bǐrú pútao hé píngguǒ. Dōngtiān hěn lěng, yǒu shíhou huì xiàxuě. Suīrán lěng, dànshì wǒ xǐhuan kàn xuě. Měi ge jìjié dōu yǒu zìjǐ de tèdiǎn, dōu hěn yǒu yìsi.",
+      "english": "The city I live in has four distinct seasons. In spring, the weather becomes warmer, the flowers in the garden all bloom, very beautiful. Summer is very hot, I often go swimming. Autumn is my favorite season. The weather is neither cold nor hot, the tree leaves turn yellow and red, the scenery is very beautiful. Also in autumn there are many fruits, such as grapes and apples. Winter is very cold, sometimes it snows. Although it's cold, I like watching snow. Each season has its own characteristics, all very interesting."
+    },
+    {
+      "id": "s5",
+      "title": "一次旅行",
+      "chinese": "去年春天，我和朋友去南方旅行了。我们坐火车去的，在火车上花了十个小时。那个城市很美，有很多历史建筑和公园。我们住在一个宾馆里，房间很干净。我们参观了很多地方，还爬了一座山。山上的风景非常漂亮。我们还品尝了当地的特色菜，味道好极了。虽然很累，但是我们玩得很开心。这次旅行让我了解了不同的文化和历史。",
+      "pinyin": "Qùnián chūntiān, wǒ hé péngyou qù nánfāng lǚxíng le. Wǒmen zuò huǒchē qù de, zài huǒchē shàng huā le shí ge xiǎoshí. Nàge chéngshì hěn měi, yǒu hěn duō lìshǐ jiànzhù hé gōngyuán. Wǒmen zhù zài yī ge bīnguǎn lǐ, fángjiān hěn gānjìng. Wǒmen cānguān le hěn duō dìfang, hái pá le yī zuò shān. Shān shàng de fēngjǐng fēicháng piàoliang. Wǒmen hái pǐnchá le dāngdì de tèsè cài, wèidao hǎo jí le. Suīrán hěn lèi, dànshì wǒmen wán de hěn kāixīn. Zhè cì lǚxíng ràng wǒ liǎojiě le bùtóng de wénhuà hé lìshǐ.",
+      "english": "Last spring, my friends and I traveled to the south. We went by train, it took ten hours on the train. That city is very beautiful, with many historical buildings and parks. We stayed in a hotel, the room was very clean. We visited many places and also climbed a mountain. The scenery on the mountain was very beautiful. We also tasted local specialty dishes, they tasted excellent. Although we were tired, we had a great time. This trip allowed me to understand different cultures and history."
+    },
+    {
+      "id": "s6",
+      "title": "我的健康生活",
+      "chinese": "我觉得健康非常重要，所以我每天都注意锻炼身体。早上我会跑步半个小时，晚上有时候去公园散步。周末的时候，我喜欢去爬山或者骑自行车。除了运动，我也很注意饮食。我每天吃很多水果和蔬菜，少吃肉。我不喝啤酒，只喝果汁和牛奶。我觉得这样的生活方式让我的身体变得更健康了。我很少生病，精神也很好。",
+      "pinyin": "Wǒ juéde jiànkāng fēicháng zhòngyào, suǒyǐ wǒ měitiān dōu zhùyì duànliàn shēntǐ. Zǎoshang wǒ huì pǎobù bàn ge xiǎoshí, wǎnshang yǒu shíhou qù gōngyuán sànbù. Zhōumò de shíhou, wǒ xǐhuan qù páshān huòzhě qí zìxíngchē. Chúle yùndòng, wǒ yě hěn zhùyì yǐnshí. Wǒ měitiān chī hěn duō shuǐguǒ hé shūcài, shǎo chī ròu. Wǒ bù hē píjiǔ, zhǐ hē guǒzhī hé niúnǎi. Wǒ juéde zhèyàng de shēnghuó fāngshì ràng wǒ de shēntǐ biàn de gèng jiànkāng le. Wǒ hěn shǎo shēngbìng, jīngshén yě hěn hǎo.",
+      "english": "I think health is very important, so I pay attention to exercising every day. In the morning I run for half an hour, in the evening I sometimes go for a walk in the park. On weekends, I like to go mountain climbing or ride a bicycle. Besides exercise, I also pay attention to my diet. I eat a lot of fruits and vegetables every day, and eat less meat. I don't drink beer, only fruit juice and milk. I think this lifestyle has made my body healthier. I rarely get sick, and my spirit is also very good."
+    },
+    {
+      "id": "s7",
+      "title": "我的奶奶",
+      "chinese": "我的奶奶今年七十五岁了。虽然她年纪大了，但是身体很健康。奶奶住在乡下，那里环境很安静，空气也很新鲜。她有一个小花园，里面种着很多花和蔬菜。奶奶每天早上都起得很早，在花园里工作。她很热情，常常给邻居送自己种的蔬菜。奶奶还会讲很多有意思的故事。每次我去看她，她都很高兴，做很多好吃的给我。我很爱我的奶奶。",
+      "pinyin": "Wǒ de nǎinai jīnnián qīshíwǔ suì le. Suīrán tā niánjì dà le, dànshì shēntǐ hěn jiànkāng. Nǎinai zhù zài xiāngxià, nàlǐ huánjìng hěn ānjìng, kōngqì yě hěn xīnxiān. Tā yǒu yī ge xiǎo huāyuán, lǐmiàn zhòng zhe hěn duō huā hé shūcài. Nǎinai měitiān zǎoshang dōu qǐ de hěn zǎo, zài huāyuán lǐ gōngzuò. Tā hěn rèqíng, chángcháng gěi línjū sòng zìjǐ zhòng de shūcài. Nǎinai hái huì jiǎng hěn duō yǒu yìsi de gùshi. Měi cì wǒ qù kàn tā, tā dōu hěn gāoxìng, zuò hěn duō hǎochī de gěi wǒ. Wǒ hěn ài wǒ de nǎinai.",
+      "english": "My grandmother is seventy-five years old this year. Although she's old, her health is very good. Grandma lives in the countryside, where the environment is very quiet and the air is very fresh. She has a small garden with many flowers and vegetables planted in it. Grandma gets up very early every morning and works in the garden. She's very warm-hearted and often gives neighbors vegetables she's grown herself. Grandma can also tell many interesting stories. Every time I go to see her, she's very happy and makes lots of delicious food for me. I love my grandmother very much."
+    },
+    {
+      "id": "s8",
+      "title": "参加比赛",
+      "chinese": "上个月我参加了学校的篮球比赛。我们班组成了一个队，每天下午都在操场上练习。比赛那天，很多同学都来看我们比赛。比赛开始了，我们都非常努力。虽然对方的队很强，但是我们没有放弃。比赛进行得很激烈，最后我们班赢了。大家都很高兴，一起欢呼。通过这次比赛，我明白了团队合作的重要性。我们都为这个结果感到骄傲。",
+      "pinyin": "Shàng ge yuè wǒ cānjiā le xuéxiào de lánqiú bǐsài. Wǒmen bān zǔchéng le yī ge duì, měitiān xiàwǔ dōu zài cāochǎng shàng liànxí. Bǐsài nà tiān, hěn duō tóngxué dōu lái kàn wǒmen bǐsài. Bǐsài kāishǐ le, wǒmen dōu fēicháng nǔlì. Suīrán duìfāng de duì hěn qiáng, dànshì wǒmen méiyǒu fàngqì. Bǐsài jìnxíng de hěn jīliè, zuìhòu wǒmen bān yíng le. Dàjiā dōu hěn gāoxìng, yīqǐ huānhū. Tōngguò zhè cì bǐsài, wǒ míngbai le tuánduì hézuò de zhòngyào xìng. Wǒmen dōu wèi zhège jiéguǒ gǎndào jiāo'ào.",
+      "english": "Last month I participated in the school basketball game. Our class formed a team and practiced on the playground every afternoon. On the day of the game, many classmates came to watch us play. The game started, we all worked very hard. Although the opposing team was very strong, we didn't give up. The game was very intense, and in the end our class won. Everyone was very happy and cheered together. Through this competition, I understood the importance of teamwork. We all felt proud of this result."
+    },
+    {
+      "id": "s9",
+      "title": "在超市工作",
+      "chinese": "我的表姐在一个大超市工作。她每天早上八点去上班，晚上六点下班。超市很大，有五层楼。一楼卖水果和蔬菜，二楼卖衣服和鞋子，三楼是厨房用品。我表姐在二楼工作，她的工作是帮助客人找到他们需要的东西。她说工作很忙，但是她觉得很有意思。因为每天都能见到不同的人，学到很多东西。她很喜欢她的工作。",
+      "pinyin": "Wǒ de biǎojiě zài yī ge dà chāoshì gōngzuò. Tā měitiān zǎoshang bā diǎn qù shàngbān, wǎnshang liù diǎn xiàbān. Chāoshì hěn dà, yǒu wǔ céng lóu. Yī lóu mài shuǐguǒ hé shūcài, èr lóu mài yīfu hé xiézi, sān lóu shì chúfáng yòngpǐn. Wǒ biǎojiě zài èr lóu gōngzuò, tā de gōngzuò shì bāngzhù kèrén zhǎodào tāmen xūyào de dōngxi. Tā shuō gōngzuò hěn máng, dànshì tā juéde hěn yǒu yìsi. Yīnwèi měitiān dōu néng jiàndào bùtóng de rén, xué dào hěn duō dōngxi. Tā hěn xǐhuan tā de gōngzuò.",
+      "english": "My cousin works at a large supermarket. She goes to work at eight in the morning and gets off work at six in the evening every day. The supermarket is very large, with five floors. The first floor sells fruits and vegetables, the second floor sells clothes and shoes, the third floor has kitchen supplies. My cousin works on the second floor, her job is to help customers find what they need. She says the work is busy, but she finds it very interesting. Because every day she can meet different people and learn many things. She really likes her job."
+    },
+    {
+      "id": "s10",
+      "title": "学做中国菜",
+      "chinese": "我一直想学做中国菜。上个月我开始跟一位中国朋友学习。他教我做了几个简单的菜，比如炒鸡蛋、煮面条。刚开始的时候我觉得很难，因为要记住很多步骤。但是我的朋友很耐心，一步一步地教我。现在我已经会做几道菜了。我的家人都说我做的菜很好吃。我打算继续学习，希望能做出更多美味的中国菜。我觉得做菜是一件很有趣的事情。",
+      "pinyin": "Wǒ yīzhí xiǎng xué zuò Zhōngguó cài. Shàng ge yuè wǒ kāishǐ gēn yī wèi Zhōngguó péngyou xuéxí. Tā jiāo wǒ zuò le jǐ ge jiǎndān de cài, bǐrú chǎo jīdàn, zhǔ miàntiáo. Gāng kāishǐ de shíhou wǒ juéde hěn nán, yīnwèi yào jì zhù hěn duō bùzhòu. Dànshì wǒ de péngyou hěn nàixīn, yī bù yī bù de jiāo wǒ. Xiànzài wǒ yǐjīng huì zuò jǐ dào cài le. Wǒ de jiārén dōu shuō wǒ zuò de cài hěn hǎochī. Wǒ dǎsuàn jìxù xuéxí, xīwàng néng zuò chū gèng duō měiwèi de Zhōngguó cài. Wǒ juéde zuò cài shì yī jiàn hěn yǒuqù de shìqing.",
+      "english": "I've always wanted to learn to cook Chinese food. Last month I started learning from a Chinese friend. He taught me to make several simple dishes, such as scrambled eggs and noodles. At first I found it very difficult because I had to remember many steps. But my friend was very patient and taught me step by step. Now I can already make several dishes. My family all say the dishes I make are delicious. I plan to continue learning, hoping to make more delicious Chinese dishes. I think cooking is a very interesting thing."
+    }
+  ]
+}

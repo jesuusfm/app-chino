@@ -1,0 +1,898 @@
+================================================================================
+                                     HSK 4                                      
+================================================================================
+
+                                   VOCABULARY                                   
+--------------------------------------------------------------------------------
+
+1. 爱情
+2. 安排
+3. 安全
+4. 按时
+5. 按照
+6. 暗
+7. 包括
+8. 保护
+9. 保证
+10. 报道
+11. 报名
+12. 抱
+13. 抱歉
+14. 倍
+15. 本来
+16. 笨
+17. 笔记本
+18. 毕业
+19. 遍
+20. 标准
+21. 表达
+22. 表格
+23. 表扬
+24. 饼干
+25. 并且
+26. 博士
+27. 不但
+28. 不得不
+29. 不管
+30. 不过
+31. 不仅
+32. 部分
+33. 擦
+34. 猜
+35. 材料
+36. 参观
+37. 差不多
+38. 尝
+39. 场
+40. 超过
+41. 吵
+42. 成功
+43. 成熟
+44. 成为
+45. 诚实
+46. 乘坐
+47. 吃惊
+48. 抽烟
+49. 出差
+50. 出发
+51. 出生
+52. 传真
+53. 窗户
+54. 词典
+55. 从来
+56. 粗心
+57. 答案
+58. 打扮
+59. 打扰
+60. 打印
+61. 打折
+62. 打针
+63. 大夫
+64. 大概
+65. 大使馆
+66. 大约
+67. 代表
+68. 代替
+69. 戴
+70. 弹
+71. 当
+72. 当地
+73. 当时
+74. 刀
+75. 导游
+76. 到处
+77. 到底
+78. 道歉
+79. 地球
+80. 地址
+81. 得意
+82. 等
+83. 等
+84. 底
+85. 调查
+86. 掉
+87. 丢
+88. 动作
+89. 堵车
+90. 肚子
+91. 断
+92. 对
+93. 对
+94. 对话
+95. 对面
+96. 顿
+97. 朵
+98. 儿童
+99. 而
+100. 发
+101. 发生
+102. 发展
+103. 法律
+104. 翻译
+105. 烦恼
+106. 反对
+107. 反映
+108. 范围
+109. 方法
+110. 方面
+111. 方向
+112. 访问
+113. 放弃
+114. 放暑假
+115. 分之
+116. 份
+117. 丰富
+118. 风景
+119. 否则
+120. 符合
+121. 父亲
+122. 负责
+123. 复印
+124. 复杂
+125. 富
+126. 改变
+127. 感动
+128. 感觉
+129. 感情
+130. 感谢
+131. 干
+132. 干杯
+133. 干燥
+134. 刚刚
+135. 高级
+136. 个子
+137. 各
+138. 工具
+139. 工资
+140. 公里
+141. 共同
+142. 购物
+143. 够
+144. 估计
+145. 孤单
+146. 鼓励
+147. 鼓掌
+148. 故意
+149. 顾客
+150. 挂
+151. 关键
+152. 观众
+153. 管理
+154. 光
+155. 广播
+156. 广告
+157. 逛
+158. 规定
+159. 国际
+160. 果然
+161. 过
+162. 过
+163. 过程
+164. 咳嗽
+165. 海洋
+166. 害羞
+167. 寒假
+168. 汗
+169. 航班
+170. 好处
+171. 好像
+172. 号码
+173. 合格
+174. 合适
+175. 盒子
+176. 猴子
+177. 后悔
+178. 后来
+179. 厚
+180. 忽然
+181. 互相
+182. 护士
+183. 怀疑
+184. 回忆
+185. 活动
+186. 活泼
+187. 火
+188. 获得
+189. 积极
+190. 积累
+191. 基础
+192. 激动
+193. 及时
+194. 即使
+195. 极其
+196. 集合
+197. 计划
+198. 记者
+199. 技术
+200. 既然
+201. 继续
+202. 寄
+203. 加班
+204. 加油站
+205. 家具
+206. 假
+207. 价格
+208. 坚持
+209. 减肥
+210. 减少
+211. 将来
+212. 奖金
+213. 降低
+214. 交
+215. 交流
+216. 交通
+217. 骄傲
+218. 饺子
+219. 教授
+220. 教育
+221. 接受
+222. 节约
+223. 结果
+224. 解释
+225. 尽管
+226. 紧张
+227. 进行
+228. 禁止
+229. 京剧
+230. 经济
+231. 经历
+232. 经验
+233. 精彩
+234. 精神
+235. 警察
+236. 竞争
+237. 竟然
+238. 镜子
+239. 究竟
+240. 举办
+241. 拒绝
+242. 距离
+243. 开玩笑
+244. 看法
+245. 考虑
+246. 科学
+247. 棵
+248. 可怜
+249. 可是
+250. 可惜
+251. 肯定
+252. 空气
+253. 恐怕
+254. 苦
+255. 宽
+256. 困
+257. 困难
+258. 扩大
+259. 垃圾桶
+260. 拉
+261. 辣
+262. 来不及
+263. 来得及
+264. 懒
+265. 浪费
+266. 浪漫
+267. 老虎
+268. 冷静
+269. 礼貌
+270. 理发
+271. 理解
+272. 理想
+273. 力气
+274. 厉害
+275. 例如
+276. 俩
+277. 连
+278. 联系
+279. 凉快
+280. 亮
+281. 聊天
+282. 另外
+283. 流泪
+284. 流利
+285. 流行
+286. 留
+287. 留学
+288. 律师
+289. 乱
+290. 麻烦
+291. 马虎
+292. 满
+293. 毛巾
+294. 美丽
+295. 梦
+296. 密码
+297. 免费
+298. 民族
+299. 母亲
+300. 目的
+301. 耐心
+302. 难道
+303. 难受
+304. 内
+305. 内容
+306. 能力
+307. 年龄
+308. 农村
+309. 弄
+310. 暖和
+311. 偶尔
+312. 排列
+313. 判断
+314. 陪
+315. 批评
+316. 皮肤
+317. 脾气
+318. 篇
+319. 骗
+320. 乒乓球
+321. 平时
+322. 瓶子
+323. 破
+324. 普遍
+325. 其次
+326. 其中
+327. 起飞
+328. 起来
+329. 气候
+330. 千万
+331. 签证
+332. 墙
+333. 敲
+334. 桥
+335. 巧克力
+336. 亲戚
+337. 轻
+338. 轻松
+339. 情况
+340. 请假
+341. 请客
+342. 穷
+343. 区别
+344. 取
+345. 全部
+346. 缺点
+347. 缺少
+348. 却
+349. 确实
+350. 群
+351. 然而
+352. 热闹
+353. 人民币
+354. 任何
+355. 任务
+356. 扔
+357. 仍然
+358. 日记
+359. 入口
+360. 软
+361. 散步
+362. 森林
+363. 沙发
+364. 伤心
+365. 商量
+366. 稍微
+367. 社会
+368. 申请
+369. 深
+370. 甚至
+371. 生活
+372. 生命
+373. 省
+374. 剩
+375. 失败
+376. 失望
+377. 师傅
+378. 狮子
+379. 湿润
+380. 十分
+381. 实际
+382. 实在
+383. 食品
+384. 使用
+385. 世纪
+386. 市场
+387. 试
+388. 适合
+389. 适应
+390. 收
+391. 收入
+392. 收拾
+393. 首都
+394. 首先
+395. 受不了
+396. 受到
+397. 售货员
+398. 输
+399. 熟悉
+400. 数量
+401. 数字
+402. 帅
+403. 顺便
+404. 顺利
+405. 顺序
+406. 说明
+407. 硕士
+408. 死
+409. 速度
+410. 塑料袋
+411. 酸
+412. 算
+413. 随便
+414. 随着
+415. 孙子
+416. 所有
+417. 台
+418. 抬
+419. 态度
+420. 谈
+421. 汤
+422. 躺
+423. 趟
+424. 讨论
+425. 讨厌
+426. 特点
+427. 提供
+428. 提前
+429. 提醒
+430. 填空
+431. 条件
+432. 停止
+433. 挺
+434. 通过
+435. 通知
+436. 同情
+437. 推
+438. 推迟
+439. 脱
+440. 袜子
+441. 完全
+442. 网球
+443. 网站
+444. 往
+445. 往往
+446. 危险
+447. 味道
+448. 温度
+449. 文章
+450. 握手
+451. 污染
+452. 无
+453. 无聊
+454. 无论
+455. 误会
+456. 吸引
+457. 洗衣机
+458. 西红柿
+459. 咸
+460. 现代
+461. 限制
+462. 羡慕
+463. 相反
+464. 香
+465. 详细
+466. 响
+467. 消息
+468. 小说
+469. 效果
+470. 笑话
+471. 心情
+472. 辛苦
+473. 信任
+474. 信心
+475. 信用卡
+476. 行
+477. 醒
+478. 兴奋
+479. 幸福
+480. 性别
+481. 性格
+482. 修
+483. 许多
+484. 血
+485. 压力
+486. 牙膏
+487. 亚洲
+488. 呀
+489. 严格
+490. 严重
+491. 研究生
+492. 盐
+493. 演出
+494. 演员
+495. 阳光
+496. 养成
+497. 样子
+498. 邀请
+499. 钥匙
+500. 也许
+501. 叶子
+502. 页
+503. 一切
+504. 以
+505. 亿
+506. 艺术
+507. 意见
+508. 因此
+509. 引起
+510. 饮料
+511. 印象
+512. 赢
+513. 硬
+514. 永远
+515. 勇敢
+516. 优点
+517. 优秀
+518. 幽默
+519. 尤其
+520. 由
+521. 由于
+522. 有趣
+523. 友好
+524. 友谊
+525. 于是
+526. 愉快
+527. 与
+528. 羽毛球
+529. 语法
+530. 语言
+531. 预习
+532. 原来
+533. 原谅
+534. 原因
+535. 圆
+536. 约会
+537. 阅读
+538. 允许
+539. 杂志
+540. 咱们
+541. 暂时
+542. 脏
+543. 责任
+544. 增加
+545. 增长
+546. 窄
+547. 长城
+548. 长江
+549. 招聘
+550. 著名
+551. 真正
+552. 整理
+553. 整齐
+554. 正常
+555. 正好
+556. 正确
+557. 正式
+558. 证明
+559. 之
+560. 支持
+561. 知识
+562. 直接
+563. 值得
+564. 职业
+565. 植物
+566. 只好
+567. 只要
+568. 指
+569. 至少
+570. 制造
+571. 质量
+572. 中文
+573. 重点
+574. 重视
+575. 重新
+576. 周围
+577. 猪
+578. 逐渐
+579. 主动
+580. 主意
+581. 祝贺
+582. 专门
+583. 专业
+584. 赚
+585. 撞
+586. 准确
+587. 准时
+588. 仔细
+589. 自然
+590. 总结
+591. 租
+592. 组成
+593. 组织
+594. 嘴
+595. 最好
+596. 最后
+597. 尊重
+598. 作者
+599. 座
+600. 座位
+601. 做生意
+
+Total vocabulary: 601 words
+
+
+================================================================================
+
+                                 GRAMMAR POINTS                                 
+--------------------------------------------------------------------------------
+
+
+────────────────────────────────────────────────────────────────────────────────
+CATEGORY: Adverbs
+────────────────────────────────────────────────────────────────────────────────
+
+1. Expressing almost using chadian
+
+   Structures:
+   • Note that the "Predicate" part of the structure is usually something bad or something you don't wish for, and that it didn't happen.
+     Subj. + 差点 + Predicate
+
+   Usage: To say that something bad almost happened (but didn't), you can add the word 差点 (chàdiǎn) before the verb. You will also hear 差点儿 (chàdiǎnr) in northern China. There is no difference in meaning between 差点 and 差点儿....
+
+
+2. Expressing have to with budebu
+
+   Structures:
+   • Subj. + 不得不 + Verb
+     Subj. + 不得不 + Verb
+
+   Usage: 不得不 (bùdébù) has a stronger tone than 必须 (bìxū) meaning "someone cannot help but do something."...
+
+
+3. Expressing had better with zuihao
+
+   Structures:
+   • Subj. + 最好 + Predicate
+     Subj. + 最好 + Predicate
+   • Subj. + 最好 + 别 / 不要 + Predicate
+     Subj. + 最好 + 别 / 不要 + Predicate
+
+   Usage: Sure, 最好 (zuìhǎo) means "best." But it can also be used to mean "it would be best to" or "had better." It is often used when giving advice to someone or even politely making demands....
+
+
+4. Expressing even with shenzhi
+
+   Structures:
+   • Note the word or phrase following 甚至 often uses 也 or 都 to add further emphasis. The noun being emphasized is the "surprising" one or one that is the most "extreme."
+     [Noun or Group of Nouns] + 甚至 + [Emphasized Noun] + 都 / 也 ⋯⋯
+   • Note the sentence following 甚至 often uses 也 or 都 to add further emphasis, and 连 (lián) sometimes directly follows 甚至 for further "even" emphasis.
+     ⋯⋯，甚至 + (连) ⋯⋯ + 都 / 也
+
+   Usage: 甚至 (shènzhì) is similar to "even" in English and is used for emphasis. Like "even," it can be used quite directly or in a more subtle manner. When used more subtly it acts to supplement the speaker’s initial thought, creating the impression that the speaker has realized half way through his statemen...
+
+
+5. Expressing concern with kongpa
+
+   Structures:
+   • 恐怕 comes at the beginning of the sentence. It's often used with auxiliary verbs such as 要, 会, 能, 得, etc.
+     (Reason,) 恐怕 + Subj. ⋯⋯
+
+   Usage: 恐怕 (kǒngpà) can be used to express "I'm afraid that," or "I'm concerned that," or even "I'm worried that," followed by some sort of reason. It doesn't need to be something you're literally afraid of; it may be that you're just trying to soften the blow of some bad news, as in, "I'm afraid that I'm t...
+
+
+6. Expressing just with gang
+
+   Structures:
+   • 刚 (gāng) expresses an action that happened not long ago. 刚刚 (gānggāng) is used the same way, with the same meaning.
+     Subj. + 刚 + Verb
+   • 刚 (gāng) can also express "from the time an action happens until the present time."
+     Subj. + 刚 + Verb (+ Obj.) + Duration
+
+   Usage: For events that happened in the immediate past, in English we use the word "just." For example, if you pass a turn you were supposed to make, you might say, "I just passed it!" In Chinese, "just" can be expressed with 刚 (gāng) or 刚刚 (gānggāng)....
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+CATEGORY: Conjunctions
+────────────────────────────────────────────────────────────────────────────────
+
+7. A softer but with buguo
+
+   Structures:
+   • Just like its counterparts, 不过 is a conjunction that comes between two distinct clauses.
+     ⋯⋯ ，不过 ⋯⋯
+
+   Usage: Instead of just using 可是 or 但是, you can also use the softer and more informal 不过 (búguò), which also means "but."...
+
+
+8. Expressing in addition with haiyou
+
+   Structures:
+   • It's as simple as using 还有 before the new clause or sentence. 还有 can also be used with a comma, similar to how we can say "in addition..." in English.
+     ⋯⋯ ，还有 ，⋯⋯
+
+   Usage: 还有 (háiyǒu) is used to express "in addition..." or "and also..." in a conversation. It is for introducing new information as an afterthought....
+
+
+9. Two words for but
+
+   Structures:
+   • Click to expand for details
+     Visit AllSet Learning Wiki
+
+   Usage: Using "but" in Chinese is really simple to learn. It involves the two words 可是 (kěshì) and 但是 (dànshì). Make no "buts" about it; you'll understand it in no time!...
+
+
+10. Using er to explain contrasting ideas
+
+   Structures:
+   • Sentence 1， + 而 + Sentence 2
+     Sentence 1， + 而 + Sentence 2
+
+   Usage: The conjunction 而 (ér) is used to connect two sentences that are related to each other, and is also frequently used to emphasize contrast between two parts of the sentence. Used in this way, it can be translated as "but rather." 而 is often used in more formal or literary language, but is also common...
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+CATEGORY: Conditional Statements
+────────────────────────────────────────────────────────────────────────────────
+
+11. Expressing unless with chufei
+
+   Structures:
+   • Result / Fact ，除非 + Condition
+     Result / Fact ，除非 + Condition
+   • Condition, (要) 不然 + Result
+     Condition, (要) 不然 + Result
+   • 除非 + Condition ，[否则 / 不然] + [Result / Fact]
+     除非 + Condition ，[否则 / 不然] + [Result / Fact]
+
+   Usage: 除非 (chúfēi) can be used as a conjunction and means "unless." 否则 (fǒuzé) or 要不然 (yàobùrán) often appear in the following phrase, to form a construction meaning "unless x, otherwise y":...
+
+
+12. Expressing even if with jishi
+
+   Structures:
+   • 即使 ⋯⋯ ，也 ⋯⋯
+     即使 ⋯⋯ ，也 ⋯⋯
+
+   Usage: 即使⋯⋯也⋯⋯ (jíshǐ... yě...) means "even if... still...." In this construction, the first clause (after 即使) is a supposition, which is then struck down as impossible by the second clause (after 也) of the statement....
+
+
+13. Expressing no matter with buguan
+
+   Structures:
+   • 不管 + Question Word ，(Subj. +) 都 ⋯⋯
+     不管 + Question Word ，(Subj. +) 都 ⋯⋯
+   • 不管 + 是 + Option A + 还是 + Option B ，Subj. + 都 ⋯⋯
+     不管 + 是 + Option A + 还是 + Option B ，Subj. + 都 ⋯⋯
+   • 不管 + 多 + Adj., Subj. + 都 ⋯⋯
+     不管 + 多 + Adj., Subj. + 都 ⋯⋯
+
+   Usage: 不管 (bùguǎn) is more informal than 无论, but it is used in more or less the same way. As with other constructions, 都 and 也 can be used in the second part of the sentence to emphasize the action or decision will not change....
+
+
+14. Expressing no matter with wulun
+
+   Structures:
+   • 无论 + Circumstances + 都 / 也 + Inevitable Result
+     无论 + Circumstances + 都 / 也 + Inevitable Result
+
+   Usage: 无论 (wúlùn) means "no matter," and is generally used in the first part of the sentence. As with many other constructions, 都 and 也 can be used in the second part of the sentence to emphasize the action or decision will not change. It is more formal than 不管....
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+CATEGORY: Sentence Patterns
+────────────────────────────────────────────────────────────────────────────────
+
+15. Expressing even with lian and dou
+
+   Structures:
+   • 连 + Subj. + 都 (+ 不 / 没) + Verb
+     连 + Subj. + 都 (+ 不 / 没) + Verb
+   • 连 + Obj. + 都 (+ 不 / 没) + Verb
+     连 + Obj. + 都 (+ 不 / 没) + Verb
+
+   Usage: 连⋯⋯都⋯⋯ (lián... dōu...) is used similarly to how "even" is used in English and can emphasize certain surprising pieces of information. The tricky part about using it is that you have to remember to use both parts of the pattern (rather than just throwing in one word, like "even" in English)....
+
+
+16. Events in quick succession with yi jiu
+
+   Structures:
+   • The pattern involves two different events, the first preceded by "一," and then the second event, which follows in quick succession, preceded by 就.
+     一 + Event 1，就 + Event 2
+   • In this case, 一 means "every time," followed by some certain condition, which could be the reason or the cause of what happens after 就. The subjects of the two "Events" are usually the same.
+     一 + Reason，就 + Result
+
+   Usage: This pattern tells us that as soon as one thing happens, then another thing happens immediately afterwards. You mark the two events with 一 (yī) and 就 (jiù)....
+
+
+17. Many types of not only but also
+
+   Structures:
+   • Subj. + 不仅 / 不但 / 不只 + ⋯⋯，而且 / 还 / 也 + ⋯⋯
+     Subj. + 不仅 / 不但 / 不只 + ⋯⋯，而且 / 还 / 也 + ⋯⋯
+
+   Usage: We've seen 不但……而且 (bùdàn... érqiě) at the B1 level, but there are a number of other structures which can be used to express the same thing. 不但 can be substituted with 不仅 (bùjǐn) or 不只 (bùzhǐ), both meaning "not only," and can be followed by 而且 (érqiě), 还 (hái), or 也 (yě). Other than 不但……而且 being mor...
+
+
+18. Expressing all with suoyou
+
+   Structures:
+   • This pattern is used to refer to "all" of a noun, with the quantity of said noun usually being fairly large. You may notice that the 的 after 所有 is occasionally omitted.
+     所有 (+ 的) + Noun
+   • 所有 (+ 的) + Noun + 都 + Predicate
+     所有 (+ 的) + Noun + 都 + Predicate
+   • 不是 + 所有 (+ 的) + Noun + 都 + Predicate
+     不是 + 所有 (+ 的) + Noun + 都 + Predicate
+
+   Usage: You can use 所有 (suǒyǒu) to say "all of" something. It's what you use to say phrases like "all the money in the world" or "all of my friends."...
+
+
+19. Expressing one of with zhiyi
+
+   Structures:
+   • In order to express "one of" in Chinese, 之一 (zhī yī) can be used at the end of a noun phrase, which is often modified with 最 (zuì), meaning "the most."
+     Subj. + 是 + [Noun Phrase] + 之一
+
+   Usage: 之一 (zhīyī) is a simple phrase which means "one of." Although it uses the somewhat archaic word 之 (zhī), it's quite common in spoken Chinese, and is even commonly used in jokes....
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+CATEGORY: Complements
+────────────────────────────────────────────────────────────────────────────────
+
+20. Advanced uses of direction complement -qilai
+
+   Structures:
+   • Subj. + 把 + Obj. + 给 + Verb Phrase
+     Subj. + 把 + Obj. + 给 + Verb Phrase
+   • 把 + Obj.+ 当成 / 看成 / 当作 / 看作 +⋯⋯
+     把 + Obj.+ 当成 / 看成 / 当作 / 看作 +⋯⋯
+   • (别 / 不）把 + Obj. + 当回事
+     (别 / 不）把 + Obj. + 当回事
+   • 把 + Obj. 1 + Verb + 成 + Obj. 2
+     把 + Obj. 1 + Verb + 成 + Obj. 2
+
+   Usage: Once you've gotten the hang of the basic 把 (bǎ) sentence pattern, you can start to use it in some more complex and abstract ways....
+
+
+21. Potential complement
+
+   Structures:
+   • Subj. + Verb + 得 + Complement
+     Subj. + Verb + 得 + Complement
+   • Subj. + Verb + 不 + Complement
+     Subj. + Verb + 不 + Complement
+
+   Usage: Verbs can take potential complements to indicate whether or not an action is possible. Potential complements contain a 得 (de) or a 不 (bu) immediate after the verb being modified, and are quite common in everyday spoken Mandarin....
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+CATEGORY: Cause/Effect
+────────────────────────────────────────────────────────────────────────────────
+
+22. Expressing due to with youyu
+
+   Structures:
+   • 由于 + Cause，Effect
+     由于 + Cause，Effect
+
+
+23. Expressing since with jiran
+
+   Structures:
+   • 既然 ＋ Fact, [那 / 就 / 那就] ＋ Suggestion / Inference
+     既然 ＋ Fact, [那 / 就 / 那就] ＋ Suggestion / Inference
+   • 既然 + Fact, (那 +) Rhetorical Question
+     既然 + Fact, (那 +) Rhetorical Question
+
+   Usage: 既然 (jìrán) means "since," and is often followed by 就 to mean "since...then...." It is used like this:...
+
+
+24. Expressing therefore with yinci
+
+   Structures:
+   • Cause， + 因此 + Effect
+     Cause， + 因此 + Effect
+
+   Usage: 因此 (yīncǐ), literally "because of this," is a conjunction meaning "therefore," and is used in formal writing....
+
+
+
+
+Total grammar points: 24
+
+================================================================================

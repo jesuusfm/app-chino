@@ -1,0 +1,530 @@
+[
+  {
+    "level": "HSK 2",
+    "category": "Adverbs",
+    "points": [
+      {
+        "title": "Continuation with \"hai\"",
+        "pattern": "Subj. + 还 + Verb Phrase / Adj.",
+        "example": "你还在看书？",
+        "translation": "Are you still reading?"
+      },
+      {
+        "title": "Emphasis with \"jiushi\"",
+        "pattern": "就是 + Verb",
+        "example": "我父母就是不让我一个人去。",
+        "translation": "My parents just won't let me go alone."
+      },
+      {
+        "title": "Emphasizing quantity with \"dou\"",
+        "pattern": "大家 / 很多人 + 都⋯⋯",
+        "example": "很多地方都有wifi。",
+        "translation": "Many places have wifi."
+      },
+      {
+        "title": "Expressing \"about to\" with \"jiuyao\"",
+        "pattern": "还有 + Time Period + 就要 + Verb Phrase + 了",
+        "example": "还有五天就要放假了。",
+        "translation": "In five more days we'll have vacation."
+      },
+      {
+        "title": "Expressing \"again\" in the future with \"zai\"",
+        "pattern": "再 + Verb",
+        "example": "我下次再来。",
+        "translation": "I'll come again next time."
+      },
+      {
+        "title": "Expressing \"already\" with \"dou\"",
+        "pattern": "都 + Time + 了",
+        "example": "都九点了，快点起床！",
+        "translation": "It's already 9 o'clock, get up quickly!"
+      },
+      {
+        "title": "Expressing \"already\" with \"yijing\"",
+        "pattern": "已经⋯⋯了",
+        "example": "他已经走了。",
+        "translation": "He already left."
+      },
+      {
+        "title": "Expressing \"and also\" with \"hai\"",
+        "pattern": "还 + Verb",
+        "example": "她有一个弟弟，还有一个妹妹。",
+        "translation": "She has a younger brother, and also a younger sister."
+      },
+      {
+        "title": "Expressing earliness with \"jiu\"",
+        "pattern": "Subj. + Time + 就 + Verb + 了",
+        "example": "我昨晚八点半就睡觉了。",
+        "translation": "I went to bed at 8:30 last night."
+      },
+      {
+        "title": "Expressing \"then\" with \"jiu\"",
+        "pattern": "就 + Verb Phrase",
+        "example": "我们现在有时间，就去吧。",
+        "translation": "We have time now, so let's go."
+      },
+      {
+        "title": "Negative commands with \"bie\"",
+        "pattern": "别 + Verb",
+        "example": "别走。",
+        "translation": "Don't go."
+      }
+    ]
+  },
+  {
+    "level": "HSK 2",
+    "category": "Adverbs with Adjectives",
+    "points": [
+      {
+        "title": "Asking about degree with \"duo\"",
+        "pattern": "Subj. + 多 + Adj. ?",
+        "example": "他多高？",
+        "translation": "How tall is he?"
+      },
+      {
+        "title": "Expressing \"a little too\" with \"you dian\"",
+        "pattern": "有点(儿) + Adj.",
+        "example": "我有点饿。",
+        "translation": "I'm a little hungry."
+      },
+      {
+        "title": "Expressing distance with \"li\"",
+        "pattern": "Place 1 + 离 + Place 2 + Adv. + 近 / 远",
+        "example": "我家离大学很近。",
+        "translation": "My home is very close to the university."
+      },
+      {
+        "title": "Expressing \"even more\" with \"geng\"",
+        "pattern": "更 + Adj.",
+        "example": "我想找一个更有钱的男朋友。",
+        "translation": "I want to find an even richer boyfriend."
+      },
+      {
+        "title": "Expressing \"really\" with \"zhen\"",
+        "pattern": "真 + Adj.",
+        "example": "你女朋友真漂亮。",
+        "translation": "Your girlfriend is really pretty."
+      },
+      {
+        "title": "Moderating positive adjectives with \"hai\"",
+        "pattern": "还 + Adj.",
+        "example": "还可以。还好。",
+        "translation": "It's OK. Not bad."
+      },
+      {
+        "title": "Modifying nouns with phrase + \"de\"",
+        "pattern": "Phrase + 的 + Noun",
+        "example": "去北京的火车。今天来的人。",
+        "translation": "The train to Beijing. The people who came today."
+      },
+      {
+        "title": "Superlative \"zui\"",
+        "pattern": "最 + Adj. (+ 了)",
+        "example": "谁最有钱？",
+        "translation": "Who is the richest?"
+      }
+    ]
+  },
+  {
+    "level": "HSK 2",
+    "category": "Particles",
+    "points": [
+      {
+        "title": "Aspect particle \"zhe\"",
+        "pattern": "Verb + 着",
+        "example": "我读，你听着。",
+        "translation": "I'll read, you listen."
+      },
+      {
+        "title": "Conceding with \"ba\"",
+        "pattern": "⋯⋯吧",
+        "example": "那好吧。",
+        "translation": "OK then."
+      },
+      {
+        "title": "Expressing \"already\" with just \"le\"",
+        "pattern": "Subj. + Verb Phrase + 了",
+        "example": "你应该问老师。我问了。",
+        "translation": "You should ask the teacher. I did."
+      },
+      {
+        "title": "Expressing experiences with \"guo\"",
+        "pattern": "Verb + 过",
+        "example": "我去过中国。",
+        "translation": "I've been to China."
+      },
+      {
+        "title": "Modal particle \"ne\"",
+        "pattern": "⋯⋯呢 ?",
+        "example": "我不要回家。还早呢！",
+        "translation": "I don't want to go home. It's still early!"
+      },
+      {
+        "title": "Using \"guo\" with \"le\"",
+        "pattern": "Verb + 过 + 了",
+        "example": "她吃过了。",
+        "translation": "She already ate."
+      }
+    ]
+  },
+  {
+    "level": "HSK 2",
+    "category": "Prepositions",
+    "points": [
+      {
+        "title": "Basic comparisons with \"bi\"",
+        "pattern": "Noun 1 + 比 + Noun 2 + Adj.",
+        "example": "你比我胖。",
+        "translation": "You're fatter than me."
+      },
+      {
+        "title": "Expressing \"for\" with \"gei\"",
+        "pattern": "Subj. + 给 + Recipient + Verb Phrase",
+        "example": "妈妈在给孩子们做饭。",
+        "translation": "Mom is cooking for the kids."
+      },
+      {
+        "title": "Expressing \"from… to…\" with \"cong… dao…\"",
+        "pattern": "从⋯⋯到⋯⋯",
+        "example": "从1号到5号我在上海。",
+        "translation": "From the 1st to the 5th I'm in Shanghai."
+      },
+      {
+        "title": "Expressing \"toward\" with \"wang\"",
+        "pattern": "往 + Direction Word / 往 + Direction / Place + Verb",
+        "example": "往前走。",
+        "translation": "Go forward."
+      },
+      {
+        "title": "Using \"dui\" with verbs",
+        "pattern": "Subj. + 对 + Person + Verb",
+        "example": "宝宝对我笑了。",
+        "translation": "The baby smiled at me."
+      }
+    ]
+  },
+  {
+    "level": "HSK 2",
+    "category": "Verbs",
+    "points": [
+      {
+        "title": "Auxiliary verb \"yao\" and its multiple meanings",
+        "pattern": "要 + Noun / 要 + Verb",
+        "example": "我要一杯水。",
+        "translation": "I want a glass of water."
+      },
+      {
+        "title": "Expressing \"be going to\" with \"yao\"",
+        "pattern": "Subj. + 要 + Verb (+ 了)",
+        "example": "我要去吃饭，你去吗？",
+        "translation": "I'm going to eat, are you coming?"
+      },
+      {
+        "title": "Expressing permission with \"keyi\"",
+        "pattern": "可以 + Verb",
+        "example": "这里可以吸烟吗?",
+        "translation": "Can I smoke here?"
+      },
+      {
+        "title": "Wanting to do something with \"yao\"",
+        "pattern": "要 + Verb",
+        "example": "我要吃饭。",
+        "translation": "I want to eat."
+      },
+      {
+        "title": "Actions in a row",
+        "pattern": "(Verb Phrase 1) + (Verb Phrase 2)",
+        "example": "我们去咖啡店喝咖啡吧。",
+        "translation": "Let's go to the coffee shop and drink coffee."
+      },
+      {
+        "title": "Expressing \"together\" with \"yiqi\"",
+        "pattern": "一起 + Verb",
+        "example": "我们一起去吧！",
+        "translation": "Let's go together!"
+      },
+      {
+        "title": "Measure words for verbs",
+        "pattern": "Verb + Number + Measure Word",
+        "example": "做三次。读两遍。",
+        "translation": "Do it three times. Read it twice."
+      },
+      {
+        "title": "Negative commands with \"buyao\"",
+        "pattern": "不要 + Verb",
+        "example": "不要说英文！",
+        "translation": "Don't speak English!"
+      },
+      {
+        "title": "Reduplication of verbs",
+        "pattern": "Verb + Verb",
+        "example": "你看看。",
+        "translation": "Take a look."
+      },
+      {
+        "title": "Special cases of \"zai\" following verbs",
+        "pattern": "Verb + 在 + Place",
+        "example": "我住在北京。",
+        "translation": "I live in Beijing."
+      },
+      {
+        "title": "Using \"dao\" to mean \"to go to\"",
+        "pattern": "到 + Place",
+        "example": "我到上海。",
+        "translation": "I'm going to Shanghai."
+      },
+      {
+        "title": "Using \"hao\" to mean \"easy\"",
+        "pattern": "好 + Verb",
+        "example": "好做。好买。",
+        "translation": "Easy to do. Easy to buy."
+      },
+      {
+        "title": "Verbing briefly with \"yixia\"",
+        "pattern": "Verb + 一下",
+        "example": "你看一下。",
+        "translation": "Take a look."
+      },
+      {
+        "title": "Verbs followed by \"gei\"",
+        "pattern": "Subj. + Verb + 给 + Recipient + Obj.",
+        "example": "他送给我一束花。",
+        "translation": "He gave me a bouquet of flowers."
+      },
+      {
+        "title": "Verbs preceded by \"gei\"",
+        "pattern": "Subj. + 给 + Target + Verb + Obj.",
+        "example": "现在不要给他打电话。",
+        "translation": "Don't call him now."
+      },
+      {
+        "title": "Verbs that take double objects",
+        "pattern": "Subj. + Verb + Indirect Obj. + Direct Obj.",
+        "example": "我问了老师一个问题。",
+        "translation": "I asked the teacher a question."
+      },
+      {
+        "title": "Using the verb \"xing\"",
+        "pattern": "姓 + Surname",
+        "example": "你姓什么？",
+        "translation": "What's your surname?"
+      }
+    ]
+  },
+  {
+    "level": "HSK 2",
+    "category": "Complements",
+    "points": [
+      {
+        "title": "Degree complement",
+        "pattern": "Verb + 得⋯⋯",
+        "example": "你做得不错。",
+        "translation": "You did pretty well."
+      },
+      {
+        "title": "Potential complement \"-bu dong\" for not understanding",
+        "pattern": "Verb + 不懂",
+        "example": "我听不懂。",
+        "translation": "I don't understand."
+      },
+      {
+        "title": "Result complements",
+        "pattern": "Verb + 好 / 完 / 错",
+        "example": "我们吃好了。",
+        "translation": "We finished eating."
+      },
+      {
+        "title": "Result complements \"-dao\" and \"-jian\"",
+        "pattern": "Verb + 到 / 见",
+        "example": "听到了吗？",
+        "translation": "Did you hear it?"
+      },
+      {
+        "title": "Result complement \"-wan\" for finishing",
+        "pattern": "Verb + 完 (+ 了)",
+        "example": "我说完了。",
+        "translation": "I finished speaking."
+      }
+    ]
+  },
+  {
+    "level": "HSK 2",
+    "category": "Question Forms",
+    "points": [
+      {
+        "title": "Affirmative-negative question",
+        "pattern": "Verb + 不 + Verb / Adj. + 不 + Adj.",
+        "example": "去不去？好不好?",
+        "translation": "Are you going or not? Is it good or not?"
+      },
+      {
+        "title": "Asking why with \"zenme\"",
+        "pattern": "怎么⋯⋯？",
+        "example": "你怎么没来？",
+        "translation": "Why didn't you come?"
+      },
+      {
+        "title": "Simple rhetorical questions",
+        "pattern": "不是……吗？",
+        "example": "不是说好了吗？",
+        "translation": "Didn't we agree?"
+      },
+      {
+        "title": "Tag questions with \"bu\"",
+        "pattern": "⋯⋯是不是 / 对不对 / 好不好?",
+        "example": "你们明天来，好不好?",
+        "translation": "You're coming tomorrow, OK?"
+      },
+      {
+        "title": "Tag questions with \"ma\"",
+        "pattern": "⋯⋯是吗 / 对吗 / 好吗?",
+        "example": "这样做，对吗?",
+        "translation": "Do it this way, OK?"
+      }
+    ]
+  },
+  {
+    "level": "HSK 2",
+    "category": "Sentence Patterns",
+    "points": [
+      {
+        "title": "Cause and effect with \"yinwei\" and \"suoyi\"",
+        "pattern": "因为⋯⋯所以⋯⋯",
+        "example": "因为饿了，所以吃饭。",
+        "translation": "Because I'm hungry, so I'm eating."
+      },
+      {
+        "title": "Expressing \"about to happen\" with \"le\"",
+        "pattern": "快 + Verb / Adj. + 了",
+        "example": "快下雨了。",
+        "translation": "It's about to rain."
+      },
+      {
+        "title": "Expressing \"everything\" with \"shenme dou\"",
+        "pattern": "什么 + 都 / 也⋯⋯",
+        "example": "爸爸什么都知道。",
+        "translation": "Dad knows everything."
+      },
+      {
+        "title": "Expressing \"stop doing\" with \"bie… le\"",
+        "pattern": "别 + Verb + 了",
+        "example": "别哭了，烦死了。",
+        "translation": "Stop crying, it's so annoying."
+      },
+      {
+        "title": "The \"shi... de\" construction for indicating purpose",
+        "pattern": "是⋯⋯的",
+        "example": "我是来上海旅游的。",
+        "translation": "I came to Shanghai to travel."
+      },
+      {
+        "title": "Expressing \"every time\" with \"mei\" and \"dou\"",
+        "pattern": "每次 + Event 1 + 都 + Event 2",
+        "example": "为什么每次我来他都不在。",
+        "translation": "Why is he never here when I come?"
+      },
+      {
+        "title": "Expressing \"much more\" in comparisons",
+        "pattern": "Noun 1 + 比 + Noun 2 + Adj. + 多了",
+        "example": "拼音比汉字容易多了。",
+        "translation": "Pinyin is much easier than Chinese characters."
+      },
+      {
+        "title": "Expressing \"although\" with \"suiran\" and \"danshi\"",
+        "pattern": "虽然⋯⋯，但是 / 可是⋯⋯",
+        "example": "虽然渴了，但是不想喝啤酒。",
+        "translation": "Although I'm thirsty, I don't want to drink beer."
+      }
+    ]
+  },
+  {
+    "level": "HSK 2",
+    "category": "Numbers and Measure Words",
+    "points": [
+      {
+        "title": "Expressing \"every\" with \"mei\"",
+        "pattern": "每 + Measure Word (+ Noun)",
+        "example": "每个人。每天。",
+        "translation": "Everyone. Every day."
+      },
+      {
+        "title": "Measure words for counting",
+        "pattern": "Number + Measure Word + Noun",
+        "example": "一个人。一杯水。",
+        "translation": "One person. One glass of water."
+      },
+      {
+        "title": "Measure words with \"this\" and \"that\"",
+        "pattern": "这 / 那 + Measure Word (+ Noun)",
+        "example": "那个人。这杯水。",
+        "translation": "That person. This glass of water."
+      },
+      {
+        "title": "Ordinal numbers with \"di\"",
+        "pattern": "第 + Number (+ Measure Word)",
+        "example": "你是我的第一个朋友。",
+        "translation": "You're my first friend."
+      },
+      {
+        "title": "Using \"ji\" to mean \"several\"",
+        "pattern": "几 + Measure Word + Noun",
+        "example": "桌子上有几本书。",
+        "translation": "There are several books on the table."
+      },
+      {
+        "title": "Indicating a number in excess",
+        "pattern": "Number + 多",
+        "example": "三十多岁",
+        "translation": "Thirty-something years old"
+      },
+      {
+        "title": "Reduplication of measure words",
+        "pattern": "MW + MW",
+        "example": "个个都很好。",
+        "translation": "Each one is good."
+      }
+    ]
+  },
+  {
+    "level": "HSK 2",
+    "category": "Comparisons",
+    "points": [
+      {
+        "title": "Comparing \"yao\" and \"xiang\"",
+        "pattern": "要 vs 想",
+        "example": "我要一杯水。我想你。",
+        "translation": "I want a glass of water. I miss you."
+      },
+      {
+        "title": "Comparing \"hui,\" \"neng,\" \"keyi\"",
+        "pattern": "会 vs. 能 vs. 可以",
+        "example": "我会跳舞。这里不能跳舞。我可以请你跳舞吗？",
+        "translation": "I can dance. You can't dance here. May I ask you to dance?"
+      },
+      {
+        "title": "Comparing \"er\" and \"liang\"",
+        "pattern": "二 vs 两",
+        "example": "两个人。二十二。",
+        "translation": "Two people. Twenty-two."
+      }
+    ]
+  },
+  {
+    "level": "HSK 2",
+    "category": "Other Structures",
+    "points": [
+      {
+        "title": "The filler word \"neige\"",
+        "pattern": "⋯⋯那个⋯⋯",
+        "example": "那个⋯⋯你可以做我的女朋友吗？",
+        "translation": "Um... can you be my girlfriend?"
+      },
+      {
+        "title": "Expressing \"when\" with \"de shihou\"",
+        "pattern": "⋯⋯的时候",
+        "example": "你不在的时候，我会想你。",
+        "translation": "When you're not here, I'll miss you."
+      }
+    ]
+  }
+]

@@ -1,0 +1,677 @@
+{
+  "level": "HSK 1",
+  "dialogues": [
+    {
+      "id": "d1",
+      "title": "见面问好",
+      "lines": [
+        {
+          "speaker": "A",
+          "chinese": "你好！你叫什么名字？",
+          "pinyin": "Nǐ hǎo! Nǐ jiào shénme míngzi?",
+          "english": "Hello! What's your name?"
+        },
+        {
+          "speaker": "B",
+          "chinese": "我叫小王。你呢？",
+          "pinyin": "Wǒ jiào Xiǎo Wáng. Nǐ ne?",
+          "english": "My name is Xiao Wang. And you?"
+        },
+        {
+          "speaker": "A",
+          "chinese": "我叫李明。很高兴认识你。",
+          "pinyin": "Wǒ jiào Lǐ Míng. Hěn gāoxìng rènshi nǐ.",
+          "english": "My name is Li Ming. Nice to meet you."
+        },
+        {
+          "speaker": "B",
+          "chinese": "我也很高兴认识你。",
+          "pinyin": "Wǒ yě hěn gāoxìng rènshi nǐ.",
+          "english": "Nice to meet you too."
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "title": "在商店买东西",
+      "lines": [
+        {
+          "speaker": "A",
+          "chinese": "你好！这个苹果多少钱？",
+          "pinyin": "Nǐ hǎo! Zhège píngguǒ duōshao qián?",
+          "english": "Hello! How much is this apple?"
+        },
+        {
+          "speaker": "B",
+          "chinese": "五块钱。",
+          "pinyin": "Wǔ kuài qián.",
+          "english": "Five yuan."
+        },
+        {
+          "speaker": "A",
+          "chinese": "我买三个。",
+          "pinyin": "Wǒ mǎi sān gè.",
+          "english": "I'll buy three."
+        },
+        {
+          "speaker": "B",
+          "chinese": "好的，十五块钱。",
+          "pinyin": "Hǎo de, shíwǔ kuài qián.",
+          "english": "Okay, fifteen yuan."
+        }
+      ]
+    },
+    {
+      "id": "d3",
+      "title": "问时间",
+      "lines": [
+        {
+          "speaker": "A",
+          "chinese": "现在几点了？",
+          "pinyin": "Xiànzài jǐ diǎn le?",
+          "english": "What time is it now?"
+        },
+        {
+          "speaker": "B",
+          "chinese": "现在是上午九点。",
+          "pinyin": "Xiànzài shì shàngwǔ jiǔ diǎn.",
+          "english": "It's 9 AM now."
+        },
+        {
+          "speaker": "A",
+          "chinese": "谢谢你。",
+          "pinyin": "Xièxie nǐ.",
+          "english": "Thank you."
+        },
+        {
+          "speaker": "B",
+          "chinese": "不客气。",
+          "pinyin": "Bú kèqi.",
+          "english": "You're welcome."
+        }
+      ]
+    },
+    {
+      "id": "d4",
+      "title": "去饭馆吃饭",
+      "lines": [
+        {
+          "speaker": "A",
+          "chinese": "你喜欢吃什么？",
+          "pinyin": "Nǐ xǐhuan chī shénme?",
+          "english": "What do you like to eat?"
+        },
+        {
+          "speaker": "B",
+          "chinese": "我喜欢吃米饭和菜。你呢？",
+          "pinyin": "Wǒ xǐhuan chī mǐfàn hé cài. Nǐ ne?",
+          "english": "I like to eat rice and vegetables. And you?"
+        },
+        {
+          "speaker": "A",
+          "chinese": "我也喜欢吃米饭。",
+          "pinyin": "Wǒ yě xǐhuan chī mǐfàn.",
+          "english": "I also like to eat rice."
+        },
+        {
+          "speaker": "B",
+          "chinese": "那我们去饭馆吃饭吧。",
+          "pinyin": "Nà wǒmen qù fànguǎn chīfàn ba.",
+          "english": "Then let's go to a restaurant to eat."
+        }
+      ]
+    },
+    {
+      "id": "d5",
+      "title": "谈天气",
+      "lines": [
+        {
+          "speaker": "A",
+          "chinese": "今天天气怎么样？",
+          "pinyin": "Jīntiān tiānqì zěnmeyàng?",
+          "english": "How's the weather today?"
+        },
+        {
+          "speaker": "B",
+          "chinese": "今天很冷。",
+          "pinyin": "Jīntiān hěn lěng.",
+          "english": "It's very cold today."
+        },
+        {
+          "speaker": "A",
+          "chinese": "明天会下雨吗？",
+          "pinyin": "Míngtiān huì xiàyǔ ma?",
+          "english": "Will it rain tomorrow?"
+        },
+        {
+          "speaker": "B",
+          "chinese": "我不知道。",
+          "pinyin": "Wǒ bù zhīdào.",
+          "english": "I don't know."
+        }
+      ]
+    },
+    {
+      "id": "d6",
+      "title": "打电话",
+      "lines": [
+        {
+          "speaker": "A",
+          "chinese": "喂，你好！我是小李。",
+          "pinyin": "Wèi, nǐ hǎo! Wǒ shì Xiǎo Lǐ.",
+          "english": "Hello! This is Xiao Li."
+        },
+        {
+          "speaker": "B",
+          "chinese": "你好！你现在在家吗？",
+          "pinyin": "Nǐ hǎo! Nǐ xiànzài zài jiā ma?",
+          "english": "Hello! Are you at home now?"
+        },
+        {
+          "speaker": "A",
+          "chinese": "是的，我在家。",
+          "pinyin": "Shì de, wǒ zài jiā.",
+          "english": "Yes, I'm at home."
+        },
+        {
+          "speaker": "B",
+          "chinese": "好的，我十分钟后去你家。",
+          "pinyin": "Hǎo de, wǒ shí fēnzhōng hòu qù nǐ jiā.",
+          "english": "Okay, I'll come to your house in ten minutes."
+        }
+      ]
+    },
+    {
+      "id": "d7",
+      "title": "在学校",
+      "lines": [
+        {
+          "speaker": "A",
+          "chinese": "你是学生吗？",
+          "pinyin": "Nǐ shì xuésheng ma?",
+          "english": "Are you a student?"
+        },
+        {
+          "speaker": "B",
+          "chinese": "是的，我是学生。你也是学生吗？",
+          "pinyin": "Shì de, wǒ shì xuésheng. Nǐ yě shì xuésheng ma?",
+          "english": "Yes, I'm a student. Are you also a student?"
+        },
+        {
+          "speaker": "A",
+          "chinese": "不，我是老师。",
+          "pinyin": "Bù, wǒ shì lǎoshī.",
+          "english": "No, I'm a teacher."
+        },
+        {
+          "speaker": "B",
+          "chinese": "你在这个学校工作吗？",
+          "pinyin": "Nǐ zài zhège xuéxiào gōngzuò ma?",
+          "english": "Do you work at this school?"
+        }
+      ]
+    },
+    {
+      "id": "d8",
+      "title": "学习汉语",
+      "lines": [
+        {
+          "speaker": "A",
+          "chinese": "你会说汉语吗？",
+          "pinyin": "Nǐ huì shuō Hànyǔ ma?",
+          "english": "Can you speak Chinese?"
+        },
+        {
+          "speaker": "B",
+          "chinese": "会一点。我在学习汉语。",
+          "pinyin": "Huì yīdiǎn. Wǒ zài xuéxí Hànyǔ.",
+          "english": "A little bit. I'm learning Chinese."
+        },
+        {
+          "speaker": "A",
+          "chinese": "你每天都学习吗？",
+          "pinyin": "Nǐ měitiān dōu xuéxí ma?",
+          "english": "Do you study every day?"
+        },
+        {
+          "speaker": "B",
+          "chinese": "是的，我每天都学习。",
+          "pinyin": "Shì de, wǒ měitiān dōu xuéxí.",
+          "english": "Yes, I study every day."
+        }
+      ]
+    },
+    {
+      "id": "d9",
+      "title": "去医院",
+      "lines": [
+        {
+          "speaker": "A",
+          "chinese": "医院在哪里？",
+          "pinyin": "Yīyuàn zài nǎlǐ?",
+          "english": "Where is the hospital?"
+        },
+        {
+          "speaker": "B",
+          "chinese": "在前面，不太远。",
+          "pinyin": "Zài qiánmiàn, bú tài yuǎn.",
+          "english": "It's ahead, not too far."
+        },
+        {
+          "speaker": "A",
+          "chinese": "我可以坐出租车去吗？",
+          "pinyin": "Wǒ kěyǐ zuò chūzūchē qù ma?",
+          "english": "Can I take a taxi there?"
+        },
+        {
+          "speaker": "B",
+          "chinese": "可以。",
+          "pinyin": "Kěyǐ.",
+          "english": "Yes, you can."
+        }
+      ]
+    },
+    {
+      "id": "d10",
+      "title": "看电影",
+      "lines": [
+        {
+          "speaker": "A",
+          "chinese": "你今天想做什么？",
+          "pinyin": "Nǐ jīntiān xiǎng zuò shénme?",
+          "english": "What do you want to do today?"
+        },
+        {
+          "speaker": "B",
+          "chinese": "我想看电影。你呢？",
+          "pinyin": "Wǒ xiǎng kàn diànyǐng. Nǐ ne?",
+          "english": "I want to watch a movie. And you?"
+        },
+        {
+          "speaker": "A",
+          "chinese": "我也想看电影。",
+          "pinyin": "Wǒ yě xiǎng kàn diànyǐng.",
+          "english": "I also want to watch a movie."
+        },
+        {
+          "speaker": "B",
+          "chinese": "好，下午三点我们去看吧。",
+          "pinyin": "Hǎo, xiàwǔ sān diǎn wǒmen qù kàn ba.",
+          "english": "Okay, let's go watch at 3 PM."
+        }
+      ]
+    },
+    {
+      "id": "d11",
+      "title": "介绍家人",
+      "lines": [
+        {
+          "speaker": "A",
+          "chinese": "这是你的家人吗？",
+          "pinyin": "Zhè shì nǐ de jiārén ma?",
+          "english": "Is this your family?"
+        },
+        {
+          "speaker": "B",
+          "chinese": "是的。这是我爸爸和妈妈。",
+          "pinyin": "Shì de. Zhè shì wǒ bàba hé māma.",
+          "english": "Yes. This is my dad and mom."
+        },
+        {
+          "speaker": "A",
+          "chinese": "你有儿子或女儿吗？",
+          "pinyin": "Nǐ yǒu érzi huò nǚ'ér ma?",
+          "english": "Do you have a son or daughter?"
+        },
+        {
+          "speaker": "B",
+          "chinese": "我有一个儿子。他今年五岁。",
+          "pinyin": "Wǒ yǒu yí ge érzi. Tā jīnnián wǔ suì.",
+          "english": "I have a son. He is five years old this year."
+        }
+      ]
+    },
+    {
+      "id": "d12",
+      "title": "买衣服",
+      "lines": [
+        {
+          "speaker": "A",
+          "chinese": "这件衣服很漂亮。",
+          "pinyin": "Zhè jiàn yīfu hěn piàoliang.",
+          "english": "This piece of clothing is very pretty."
+        },
+        {
+          "speaker": "B",
+          "chinese": "你喜欢吗？多少钱？",
+          "pinyin": "Nǐ xǐhuan ma? Duōshao qián?",
+          "english": "Do you like it? How much is it?"
+        },
+        {
+          "speaker": "A",
+          "chinese": "我很喜欢。八十块钱。",
+          "pinyin": "Wǒ hěn xǐhuan. Bāshí kuài qián.",
+          "english": "I like it very much. Eighty yuan."
+        },
+        {
+          "speaker": "B",
+          "chinese": "太贵了。我不买了。",
+          "pinyin": "Tài guì le. Wǒ bù mǎi le.",
+          "english": "Too expensive. I won't buy it."
+        }
+      ]
+    },
+    {
+      "id": "d13",
+      "title": "在家喝茶",
+      "lines": [
+        {
+          "speaker": "A",
+          "chinese": "请坐。你喝茶吗？",
+          "pinyin": "Qǐng zuò. Nǐ hē chá ma?",
+          "english": "Please sit. Do you drink tea?"
+        },
+        {
+          "speaker": "B",
+          "chinese": "好的，谢谢。我喜欢喝茶。",
+          "pinyin": "Hǎo de, xièxie. Wǒ xǐhuan hē chá.",
+          "english": "Yes, thank you. I like to drink tea."
+        },
+        {
+          "speaker": "A",
+          "chinese": "你也喝水吗？",
+          "pinyin": "Nǐ yě hē shuǐ ma?",
+          "english": "Do you also drink water?"
+        },
+        {
+          "speaker": "B",
+          "chinese": "不了，谢谢。茶就可以了。",
+          "pinyin": "Bùle, xièxie. Chá jiù kěyǐ le.",
+          "english": "No thanks. Tea is fine."
+        }
+      ]
+    },
+    {
+      "id": "d14",
+      "title": "去火车站",
+      "lines": [
+        {
+          "speaker": "A",
+          "chinese": "火车站在哪里？",
+          "pinyin": "Huǒchēzhàn zài nǎlǐ?",
+          "english": "Where is the train station?"
+        },
+        {
+          "speaker": "B",
+          "chinese": "在后面。你要去火车站吗？",
+          "pinyin": "Zài hòumiàn. Nǐ yào qù huǒchēzhàn ma?",
+          "english": "It's behind. Do you want to go to the train station?"
+        },
+        {
+          "speaker": "A",
+          "chinese": "是的。我明天去北京。",
+          "pinyin": "Shì de. Wǒ míngtiān qù Běijīng.",
+          "english": "Yes. I'm going to Beijing tomorrow."
+        },
+        {
+          "speaker": "B",
+          "chinese": "好的。你几点的火车？",
+          "pinyin": "Hǎo de. Nǐ jǐ diǎn de huǒchē?",
+          "english": "Okay. What time is your train?"
+        }
+      ]
+    },
+    {
+      "id": "d15",
+      "title": "谈宠物",
+      "lines": [
+        {
+          "speaker": "A",
+          "chinese": "你有狗吗？",
+          "pinyin": "Nǐ yǒu gǒu ma?",
+          "english": "Do you have a dog?"
+        },
+        {
+          "speaker": "B",
+          "chinese": "没有。我有一个猫。",
+          "pinyin": "Méiyǒu. Wǒ yǒu yí ge māo.",
+          "english": "No. I have a cat."
+        },
+        {
+          "speaker": "A",
+          "chinese": "你的猫叫什么名字？",
+          "pinyin": "Nǐ de māo jiào shénme míngzi?",
+          "english": "What's your cat's name?"
+        },
+        {
+          "speaker": "B",
+          "chinese": "他叫小白。很可爱。",
+          "pinyin": "Tā jiào Xiǎo Bái. Hěn kě'ài.",
+          "english": "His name is Xiao Bai. Very cute."
+        }
+      ]
+    },
+    {
+      "id": "d16",
+      "title": "在书店",
+      "lines": [
+        {
+          "speaker": "A",
+          "chinese": "你在看什么书？",
+          "pinyin": "Nǐ zài kàn shénme shū?",
+          "english": "What book are you reading?"
+        },
+        {
+          "speaker": "B",
+          "chinese": "我在看汉语书。你呢？",
+          "pinyin": "Wǒ zài kàn Hànyǔ shū. Nǐ ne?",
+          "english": "I'm reading a Chinese book. And you?"
+        },
+        {
+          "speaker": "A",
+          "chinese": "我想买一本书。",
+          "pinyin": "Wǒ xiǎng mǎi yì běn shū.",
+          "english": "I want to buy a book."
+        },
+        {
+          "speaker": "B",
+          "chinese": "这本书很好。你可以看看。",
+          "pinyin": "Zhè běn shū hěn hǎo. Nǐ kěyǐ kànkan.",
+          "english": "This book is very good. You can take a look."
+        }
+      ]
+    },
+    {
+      "id": "d17",
+      "title": "问星期",
+      "lines": [
+        {
+          "speaker": "A",
+          "chinese": "今天星期几？",
+          "pinyin": "Jīntiān xīngqī jǐ?",
+          "english": "What day is it today?"
+        },
+        {
+          "speaker": "B",
+          "chinese": "今天星期三。",
+          "pinyin": "Jīntiān xīngqī sān.",
+          "english": "Today is Wednesday."
+        },
+        {
+          "speaker": "A",
+          "chinese": "你明天工作吗？",
+          "pinyin": "Nǐ míngtiān gōngzuò ma?",
+          "english": "Do you work tomorrow?"
+        },
+        {
+          "speaker": "B",
+          "chinese": "不，明天我不工作。",
+          "pinyin": "Bù, míngtiān wǒ bù gōngzuò.",
+          "english": "No, I don't work tomorrow."
+        }
+      ]
+    },
+    {
+      "id": "d18",
+      "title": "看电视",
+      "lines": [
+        {
+          "speaker": "A",
+          "chinese": "你在做什么？",
+          "pinyin": "Nǐ zài zuò shénme?",
+          "english": "What are you doing?"
+        },
+        {
+          "speaker": "B",
+          "chinese": "我在看电视。你想看吗？",
+          "pinyin": "Wǒ zài kàn diànshì. Nǐ xiǎng kàn ma?",
+          "english": "I'm watching TV. Do you want to watch?"
+        },
+        {
+          "speaker": "A",
+          "chinese": "好的。现在几点了？",
+          "pinyin": "Hǎo de. Xiànzài jǐ diǎn le?",
+          "english": "Okay. What time is it now?"
+        },
+        {
+          "speaker": "B",
+          "chinese": "现在是下午六点。",
+          "pinyin": "Xiànzài shì xiàwǔ liù diǎn.",
+          "english": "It's 6 PM now."
+        }
+      ]
+    },
+    {
+      "id": "d19",
+      "title": "谈朋友",
+      "lines": [
+        {
+          "speaker": "A",
+          "chinese": "他是谁？",
+          "pinyin": "Tā shì shéi?",
+          "english": "Who is he?"
+        },
+        {
+          "speaker": "B",
+          "chinese": "他是我的朋友。他叫大明。",
+          "pinyin": "Tā shì wǒ de péngyou. Tā jiào Dàmíng.",
+          "english": "He's my friend. His name is Daming."
+        },
+        {
+          "speaker": "A",
+          "chinese": "你们是同学吗？",
+          "pinyin": "Nǐmen shì tóngxué ma?",
+          "english": "Are you classmates?"
+        },
+        {
+          "speaker": "B",
+          "chinese": "是的，我们是同学。",
+          "pinyin": "Shì de, wǒmen shì tóngxué.",
+          "english": "Yes, we are classmates."
+        }
+      ]
+    },
+    {
+      "id": "d20",
+      "title": "睡觉时间",
+      "lines": [
+        {
+          "speaker": "A",
+          "chinese": "你昨天几点睡觉？",
+          "pinyin": "Nǐ zuótiān jǐ diǎn shuìjiào?",
+          "english": "What time did you go to bed yesterday?"
+        },
+        {
+          "speaker": "B",
+          "chinese": "我十一点睡觉。你呢？",
+          "pinyin": "Wǒ shíyī diǎn shuìjiào. Nǐ ne?",
+          "english": "I went to bed at 11. And you?"
+        },
+        {
+          "speaker": "A",
+          "chinese": "我十二点睡觉。太晚了。",
+          "pinyin": "Wǒ shí'èr diǎn shuìjiào. Tài wǎn le.",
+          "english": "I went to bed at 12. Too late."
+        },
+        {
+          "speaker": "B",
+          "chinese": "是的。今天我们早点睡吧。",
+          "pinyin": "Shì de. Jīntiān wǒmen zǎodiǎn shuì ba.",
+          "english": "Yes. Let's go to bed early today."
+        }
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "id": "s1",
+      "title": "我的一天",
+      "chinese": "我叫小明。我是学生。我今年二十岁。我每天上午八点去学校。我在学校学习汉语。我的老师是王老师。他很好。中午我在学校吃米饭。下午我回家。我喜欢看书和看电视。",
+      "pinyin": "Wǒ jiào Xiǎo Míng. Wǒ shì xuésheng. Wǒ jīnnián èrshí suì. Wǒ měitiān shàngwǔ bā diǎn qù xuéxiào. Wǒ zài xuéxiào xuéxí Hànyǔ. Wǒ de lǎoshī shì Wáng lǎoshī. Tā hěn hǎo. Zhōngwǔ wǒ zài xuéxiào chī mǐfàn. Xiàwǔ wǒ huí jiā. Wǒ xǐhuan kàn shū hé kàn diànshì.",
+      "english": "My name is Xiao Ming. I am a student. I am twenty years old this year. I go to school at 8 AM every day. I study Chinese at school. My teacher is Teacher Wang. He is very good. At noon I eat rice at school. In the afternoon I go home. I like reading books and watching TV."
+    },
+    {
+      "id": "s2",
+      "title": "我的家",
+      "chinese": "我家有四个人。爸爸、妈妈、我和我的儿子。我爸爸是医生。他在医院工作。我妈妈是老师。她在学校工作。我儿子今年三岁。他很可爱。我们都住在北京。我很爱我的家。",
+      "pinyin": "Wǒ jiā yǒu sì ge rén. Bàba, māma, wǒ hé wǒ de érzi. Wǒ bàba shì yīshēng. Tā zài yīyuàn gōngzuò. Wǒ māma shì lǎoshī. Tā zài xuéxiào gōngzuò. Wǒ érzi jīnnián sān suì. Tā hěn kě'ài. Wǒmen dōu zhù zài Běijīng. Wǒ hěn ài wǒ de jiā.",
+      "english": "There are four people in my family. Dad, mom, me, and my son. My dad is a doctor. He works at a hospital. My mom is a teacher. She works at a school. My son is three years old this year. He is very cute. We all live in Beijing. I love my family very much."
+    },
+    {
+      "id": "s3",
+      "title": "去商店买东西",
+      "chinese": "今天我去商店。我想买一些水果。商店里有很多苹果。我很喜欢吃苹果。苹果五块钱一个。我买了六个苹果。我也买了一些水。我给了先生三十块钱。",
+      "pinyin": "Jīntiān wǒ qù shāngdiàn. Wǒ xiǎng mǎi yìxiē shuǐguǒ. Shāngdiàn lǐ yǒu hěn duō píngguǒ. Wǒ hěn xǐhuan chī píngguǒ. Píngguǒ wǔ kuài qián yí ge. Wǒ mǎi le liù ge píngguǒ. Wǒ yě mǎi le yìxiē shuǐ. Wǒ gěi le xiānsheng sānshí kuài qián.",
+      "english": "Today I went to the store. I wanted to buy some fruit. There are many apples in the store. I really like eating apples. Apples are five yuan each. I bought six apples. I also bought some water. I gave the gentleman thirty yuan."
+    },
+    {
+      "id": "s4",
+      "title": "在饭馆吃饭",
+      "chinese": "昨天我和朋友去饭馆。我们很饿。饭馆里有很多人。我们坐在椅子上。我点了米饭和菜。我的朋友喝了茶。我喝了水。我们吃得很高兴。饭很好吃。",
+      "pinyin": "Zuótiān wǒ hé péngyou qù fànguǎn. Wǒmen hěn è. Fànguǎn lǐ yǒu hěn duō rén. Wǒmen zuò zài yǐzi shàng. Wǒ diǎn le mǐfàn hé cài. Wǒ de péngyou hē le chá. Wǒ hē le shuǐ. Wǒmen chī de hěn gāoxìng. Fàn hěn hǎochī.",
+      "english": "Yesterday I went to a restaurant with friends. We were very hungry. There were many people in the restaurant. We sat on chairs. I ordered rice and vegetables. My friend drank tea. I drank water. We ate happily. The food was delicious."
+    },
+    {
+      "id": "s5",
+      "title": "学习汉语",
+      "chinese": "我在学校学习汉语。汉语很有意思。我每天都学习。我的老师很好。她会说汉语和英语。我们在学校读书、写字、说话。我有很多同学。我们都喜欢学习汉语。",
+      "pinyin": "Wǒ zài xuéxiào xuéxí Hànyǔ. Hànyǔ hěn yǒu yìsi. Wǒ měitiān dōu xuéxí. Wǒ de lǎoshī hěn hǎo. Tā huì shuō Hànyǔ hé Yīngyǔ. Wǒmen zài xuéxiào dú shū, xiě zì, shuōhuà. Wǒ yǒu hěn duō tóngxué. Wǒmen dōu xǐhuan xuéxí Hànyǔ.",
+      "english": "I study Chinese at school. Chinese is very interesting. I study every day. My teacher is very good. She can speak Chinese and English. We read, write, and speak at school. I have many classmates. We all like studying Chinese."
+    },
+    {
+      "id": "s6",
+      "title": "天气",
+      "chinese": "今天的天气很好。不冷也不热。我很高兴。昨天下雨了。很冷。我没有去学校。我在家看电视。明天会是什么天气呢？我想明天会很热。我想去商店买一些水。",
+      "pinyin": "Jīntiān de tiānqì hěn hǎo. Bù lěng yě bú rè. Wǒ hěn gāoxìng. Zuótiān xiàyǔ le. Hěn lěng. Wǒ méiyǒu qù xuéxiào. Wǒ zài jiā kàn diànshì. Míngtiān huì shì shénme tiānqì ne? Wǒ xiǎng míngtiān huì hěn rè. Wǒ xiǎng qù shāngdiàn mǎi yìxiē shuǐ.",
+      "english": "Today's weather is very good. It's neither cold nor hot. I'm very happy. It rained yesterday. It was very cold. I didn't go to school. I watched TV at home. What will the weather be like tomorrow? I think it will be very hot tomorrow. I want to go to the store to buy some water."
+    },
+    {
+      "id": "s7",
+      "title": "我的朋友",
+      "chinese": "我有一个好朋友。她叫小红。她是学生。她今年二十一岁。她很漂亮。我们是同学。我们每天一起去学校。小红喜欢看书和看电影。我也很喜欢看电影。我们常常一起去看电影。",
+      "pinyin": "Wǒ yǒu yí ge hǎo péngyou. Tā jiào Xiǎo Hóng. Tā shì xuésheng. Tā jīnnián èrshíyī suì. Tā hěn piàoliang. Wǒmen shì tóngxué. Wǒmen měitiān yìqǐ qù xuéxiào. Xiǎo Hóng xǐhuan kàn shū hé kàn diànyǐng. Wǒ yě hěn xǐhuan kàn diànyǐng. Wǒmen chángcháng yìqǐ qù kàn diànyǐng.",
+      "english": "I have a good friend. Her name is Xiao Hong. She is a student. She is twenty-one years old this year. She is very pretty. We are classmates. We go to school together every day. Xiao Hong likes reading books and watching movies. I also really like watching movies. We often go watch movies together."
+    },
+    {
+      "id": "s8",
+      "title": "在家的一天",
+      "chinese": "今天是星期天。我不去学校。我在家。上午我写字、读书。中午我吃米饭和菜。下午我看电视。我也打电话给我的朋友。晚上我和爸爸妈妈一起吃饭。今天很开心。",
+      "pinyin": "Jīntiān shì xīngqītiān. Wǒ bú qù xuéxiào. Wǒ zài jiā. Shàngwǔ wǒ xiě zì, dú shū. Zhōngwǔ wǒ chī mǐfàn hé cài. Xiàwǔ wǒ kàn diànshì. Wǒ yě dǎ diànhuà gěi wǒ de péngyou. Wǎnshàng wǒ hé bàba māma yìqǐ chīfàn. Jīntiān hěn kāixīn.",
+      "english": "Today is Sunday. I don't go to school. I'm at home. In the morning I write and read. At noon I eat rice and vegetables. In the afternoon I watch TV. I also call my friend. In the evening I eat with my parents. Today is very happy."
+    },
+    {
+      "id": "s9",
+      "title": "去北京",
+      "chinese": "明天我去北京。我很高兴。我会坐飞机去。飞机很快。我在北京有很多朋友。我想他们。我会在北京住五天。我想去看很多东西。我也想吃北京的菜。我很喜欢北京。",
+      "pinyin": "Míngtiān wǒ qù Běijīng. Wǒ hěn gāoxìng. Wǒ huì zuò fēijī qù. Fēijī hěn kuài. Wǒ zài Běijīng yǒu hěn duō péngyou. Wǒ xiǎng tāmen. Wǒ huì zài Běijīng zhù wǔ tiān. Wǒ xiǎng qù kàn hěn duō dōngxi. Wǒ yě xiǎng chī Běijīng de cài. Wǒ hěn xǐhuan Běijīng.",
+      "english": "Tomorrow I'm going to Beijing. I'm very happy. I will take a plane. Planes are very fast. I have many friends in Beijing. I miss them. I will stay in Beijing for five days. I want to go see many things. I also want to eat Beijing food. I really like Beijing."
+    },
+    {
+      "id": "s10",
+      "title": "我的工作",
+      "chinese": "我在学校工作。我是老师。我教汉语。我有很多学生。他们都很好。我每天上午八点去学校。我中午在学校吃饭。下午五点我回家。我很喜欢我的工作。我也很喜欢我的学生。",
+      "pinyin": "Wǒ zài xuéxiào gōngzuò. Wǒ shì lǎoshī. Wǒ jiāo Hànyǔ. Wǒ yǒu hěn duō xuésheng. Tāmen dōu hěn hǎo. Wǒ měitiān shàngwǔ bā diǎn qù xuéxiào. Wǒ zhōngwǔ zài xuéxiào chīfàn. Xiàwǔ wǔ diǎn wǒ huí jiā. Wǒ hěn xǐhuan wǒ de gōngzuò. Wǒ yě hěn xǐhuan wǒ de xuésheng.",
+      "english": "I work at a school. I am a teacher. I teach Chinese. I have many students. They are all very good. I go to school at 8 AM every day. I eat at school at noon. I go home at 5 PM in the afternoon. I really like my work. I also really like my students."
+    }
+  ]
+}

@@ -1,0 +1,683 @@
+================================================================================
+                                     HSK 3                                      
+================================================================================
+
+                                   VOCABULARY                                   
+--------------------------------------------------------------------------------
+
+1. 阿姨
+2. 啊
+3. 矮
+4. 爱好
+5. 安静
+6. 把
+7. 班
+8. 搬
+9. 办法
+10. 办公室
+11. 半
+12. 帮忙
+13. 包
+14. 饱
+15. 北方
+16. 被
+17. 鼻子
+18. 比较
+19. 比赛
+20. 必须
+21. 变化
+22. 表示
+23. 表演
+24. 别人
+25. 宾馆
+26. 冰箱
+27. 才
+28. 菜单
+29. 参加
+30. 草
+31. 层
+32. 差
+33. 超市
+34. 衬衫
+35. 成绩
+36. 城市
+37. 迟到
+38. 出现
+39. 除了
+40. 厨房
+41. 春
+42. 词语
+43. 聪明
+44. 打扫
+45. 打算
+46. 带
+47. 担心
+48. 蛋糕
+49. 当然
+50. 地
+51. 地方
+52. 地铁
+53. 地图
+54. 灯
+55. 低
+56. 电梯
+57. 电子
+58. 东
+59. 冬
+60. 动物
+61. 短
+62. 段
+63. 锻炼
+64. 多么
+65. 饿
+66. 而且
+67. 耳朵
+68. 发烧
+69. 发现
+70. 方便
+71. 放
+72. 放心
+73. 分
+74. 附近
+75. 复习
+76. 敢
+77. 感冒
+78. 干净
+79. 刚才
+80. 根据
+81. 跟
+82. 更
+83. 公园
+84. 故事
+85. 刮
+86. 关
+87. 关系
+88. 关心
+89. 关于
+90. 国家
+91. 果汁
+92. 过去
+93. 还是
+94. 害怕
+95. 河
+96. 黑板
+97. 护照
+98. 花
+99. 花园
+100. 画
+101. 坏
+102. 环境
+103. 换
+104. 黄
+105. 会议
+106. 或者
+107. 机会
+108. 极
+109. 几乎
+110. 记得
+111. 季节
+112. 检查
+113. 简单
+114. 见面
+115. 健康
+116. 讲
+117. 角
+118. 脚
+119. 教
+120. 接
+121. 街道
+122. 节目
+123. 节日
+124. 结婚
+125. 结束
+126. 解决
+127. 借
+128. 经常
+129. 经过
+130. 经理
+131. 久
+132. 旧
+133. 举行
+134. 句子
+135. 决定
+136. 可爱
+137. 渴
+138. 刻
+139. 客人
+140. 空调
+141. 口
+142. 哭
+143. 裤子
+144. 筷子
+145. 蓝
+146. 老
+147. 了解
+148. 离开
+149. 礼物
+150. 历史
+151. 脸
+152. 练习
+153. 辆
+154. 邻居
+155. 楼
+156. 绿
+157. 马
+158. 马上
+159. 满意
+160. 帽子
+161. 米
+162. 面包
+163. 面条
+164. 明白
+165. 拿
+166. 奶奶
+167. 南
+168. 难
+169. 难过
+170. 年级
+171. 年轻
+172. 鸟
+173. 努力
+174. 爬山
+175. 盘子
+176. 胖
+177. 啤酒
+178. 葡萄
+179. 普通话
+180. 其实
+181. 其他
+182. 奇怪
+183. 骑
+184. 铅笔
+185. 清楚
+186. 秋
+187. 裙子
+188. 然后
+189. 热情
+190. 认为
+191. 认真
+192. 容易
+193. 如果
+194. 伞
+195. 上网
+196. 生气
+197. 声音
+198. 使
+199. 世界
+200. 瘦
+201. 叔叔
+202. 舒服
+203. 树
+204. 数学
+205. 刷
+206. 双
+207. 水平
+208. 司机
+209. 虽然
+210. 太阳
+211. 糖
+212. 特别
+213. 疼
+214. 提高
+215. 体育
+216. 甜
+217. 条
+218. 同事
+219. 同意
+220. 头发
+221. 突然
+222. 图书馆
+223. 腿
+224. 完成
+225. 碗
+226. 万
+227. 忘记
+228. 为了
+229. 为什么
+230. 位
+231. 文化
+232. 习惯
+233. 洗手间
+234. 洗澡
+235. 西
+236. 夏
+237. 先
+238. 相同
+239. 相信
+240. 香蕉
+241. 像
+242. 小心
+243. 校长
+244. 鞋
+245. 新闻
+246. 新鲜
+247. 信
+248. 行李箱
+249. 兴趣
+250. 熊猫
+251. 需要
+252. 选择
+253. 眼镜
+254. 要求
+255. 爷爷
+256. 一般
+257. 一边
+258. 一定
+259. 一共
+260. 一会儿
+261. 一样
+262. 一直
+263. 以后
+264. 以前
+265. 以为
+266. 音乐
+267. 银行
+268. 应该
+269. 影响
+270. 用
+271. 游戏
+272. 有名
+273. 又
+274. 遇到
+275. 愿意
+276. 月亮
+277. 越
+278. 云
+279. 站
+280. 照顾
+281. 照片
+282. 照相机
+283. 着急
+284. 只
+285. 只
+286. 中间
+287. 终于
+288. 种
+289. 重要
+290. 周末
+291. 主要
+292. 注意
+293. 祝
+294. 字典
+295. 自己
+296. 总是
+297. 最近
+298. 作业
+299. 作用
+
+Total vocabulary: 299 words
+
+
+================================================================================
+
+                                 GRAMMAR POINTS                                 
+--------------------------------------------------------------------------------
+
+
+────────────────────────────────────────────────────────────────────────────────
+CATEGORY: Adjectives
+────────────────────────────────────────────────────────────────────────────────
+
+1. Adjectives with -ji le
+
+   Structures:
+   • Click to expand for details
+     Visit AllSet Learning Wiki
+
+   Usage: The degree complement -坏了 (huài le) is a bit like the complement -死了, and can be used to mean "extremely" in both a a positive and a negative sense....
+
+
+2. Reduplication of adjectives
+
+   Structures:
+   • Adj. + Adj. + 的 (+ Noun)
+     Adj. + Adj. + 的 (+ Noun)
+   • In the structure below, the original two-character adjective (such as 高兴, 漂亮) is "AB," where the first character of the adjective is represented by "A," and the second by "B."
+     A A B B + 的 (+ Noun)
+   • AABB + 地 + Verb
+     AABB + 地 + Verb
+   • To use a reduplicated adjective as a predicate, follow this structure:
+     Subj. + ABAB
+
+   Usage: One of the charming features of Chinese is reduplication (repeating, or doubling up) of certain words and characters, including adjectives. Reduplication can enhance the descriptive feeling of an adjective....
+
+
+3. Turning adjectives into adverbs
+
+   Structures:
+   • In Chinese, we place the structural particle 地 (de) after the adjective to make it function as an adverb.
+     Subj. + Adj. + 地 + Verb
+
+   Usage: You can easily convert most Chinese adjectives into adverbs with the particle 地 (de). This usage is very similar to the suffix -ly in English....
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+CATEGORY: Adverbs
+────────────────────────────────────────────────────────────────────────────────
+
+4. Expressing again in the past with you
+
+   Structures:
+   • Normally, 又 is used to express an action that has already happened again for (at least) the second time. It doesn't have to be in quick succession; it happened before, and now it's happened again.
+     (Subj. +) 又 + Verb + 了
+   • (Subj. +) 又 + 不 / 没 + Verb
+     (Subj. +) 又 + 不 / 没 + Verb
+
+   Usage: Whenever you want to express something that has happened again, as in, "oops, I did it again!" in Chinese, you generally want to use 又 (yòu). (You'll want to use 再 (zài) for "again" in the future.)...
+
+
+5. Expressing all along with yizhi
+
+   Structures:
+   • This structure expresses the continuous nature of an action or a circumstance.
+     Subj. + 一直 + Predicate
+
+   Usage: 一直 (yīzhí) literally means "straight." Used as an adverb, 一直 (yīzhí) can also be used to express that you have been doing something all along, have been continuously doing something since a certain time, or that something will continuously happen in the future....
+
+
+6. Expressing finally with zhongyu
+
+   Structures:
+   • Click to expand for details
+     Visit AllSet Learning Wiki
+
+   Usage: 终于 (zhōngyú) expresses that something has finally happened after a long wait. Usually the speaker is looking forward to what is happening at long last, and thus, 终于 (zhōngyú) typically carries a sense of joy or relief....
+
+
+7. Expressing lateness with cai
+
+   Structures:
+   • Subj. + Time + 才 + Verb
+     Subj. + Time + 才 + Verb
+
+   Usage: To express that something happened later than expected, you can use 才 (cái). In English, this might be expressed with "as late as" or "not until." This form is often used with a time of some sort, like a specific time of day, age, etc. This pattern is essentially the opposite of using 就 (jiù) to exp...
+
+
+8. Expressing only with zhi
+
+   Structures:
+   • The adverb 只 (zhǐ) can come directly before a verb, or before an auxiliary verb like 会 (huì) or 能 (néng).
+     只 + Verb
+
+   Usage: There are a number of different ways to express "only" in Chinese, but 只 (zhǐ) is the most basic one you need to learn first. It's an adverb, so it normally comes before verbs....
+
+
+9. Simultaneous tasks with yibian
+
+   Structures:
+   • To express that one thing is done while doing something else, the word 一边 (yībiān) is used.
+     Subj. + 一边 + Verb (，) + 一边 + Verb
+
+   Usage: Multitasking is everywhere in the modern world (what else are you doing while you read this?), but you if can focus for just a minute, you can learn a way to express simultaneous tasks in Chinese! This can be done with 一边 (yībiān)....
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+CATEGORY: Complements
+────────────────────────────────────────────────────────────────────────────────
+
+10. Direction complement
+
+   Structures:
+   • Verb + 来 / 去
+     Verb + 来 / 去
+   • Verb + [Compound Direction Complement]
+     Verb + [Compound Direction Complement]
+   • Verb + Object + Complement
+     Verb + Object + Complement
+   • Subj. + 把 + Obj. + Verb + [Direction Complement]
+     Subj. + 把 + Obj. + Verb + [Direction Complement]
+
+   Examples:
+   • 下
+     The movement is down towards the speaker: "come down"
+   • 下
+     The movement is down away from the speaker: "go down"
+   • 上
+     The movement is up towards the speaker: "come up"
+   • 上
+     The movement is up and away from the speaker: "go up"
+   • 出
+     The movement is out and towards the speaker: "come out"
+
+   Usage: A direction complement is a complement used to describe the direction of a verb. Verbs often already have some inherent movement implied, but by adding a direction complement, it becomes clearer where, exactly, that action is going....
+
+
+11. Potential complement
+
+   Structures:
+   • Subj. + Verb + 得 + Complement
+     Subj. + Verb + 得 + Complement
+   • Subj. + Verb + 不 + Complement
+     Subj. + Verb + 不 + Complement
+
+   Usage: Verbs can take potential complements to indicate whether or not an action is possible. Potential complements contain a 得 (de) or a 不 (bu) immediate after the verb being modified, and are quite common in everyday spoken Mandarin....
+
+
+12. Result complements
+
+   Structures:
+   • For the basic structure, you'll almost always see a 了 after the complement:
+     Subj. + Verb + Adj. + 了 (+ Obj.)
+   • For the basic structure, you'll often see a 了 after the complement:
+     Subj. + Verb + [One-syllable Verb] +了 (+ Obj.)
+
+   Examples:
+   • 做 完
+     做 不 完
+   • 听 懂
+     听 不 懂
+   • 看 清楚
+     看 不 清楚
+   • 洗 干净
+     洗 不 干净
+
+   Usage: Result complements come immediately after verbs to indicate that an action has led to a certain result and make that result clear to the listener. Often the complement is simply an adjective like 好 (hǎo) or a single syllable like 完 (wán)....
+
+
+13. Result complement -xiaqu
+
+   Structures:
+   • Click to expand for details
+     Visit AllSet Learning Wiki
+
+   Examples:
+   • 看
+     看 alone means 'to look'. 看见 includes the result - 'to see'.
+   • 听
+     Again, 听 alone means 'to listen', but 听到 means 'to hear'.
+   • 写
+     Write + correct ⇒ to write something correctly
+   • 学
+     Study + able ⇒ to master
+   • 洗
+     Wash + clean ⇒ to wash something and make it clean
+
+   Usage: Result complements are a kind of verbal complement that appears very frequently in Chinese. Surprisingly enough, they're used to describe the result of a verb....
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+CATEGORY: Conditional Statements
+────────────────────────────────────────────────────────────────────────────────
+
+14. Expressing as long as with zhiyao
+
+   Structures:
+   • Click to expand for details
+     Visit AllSet Learning Wiki
+
+   Usage: 只要……就…… (zhǐyào... jiù...) means "as long as... then...." In other words, whenever A happens, B (always) results....
+
+
+15. Expressing only if with zhiyou
+
+   Structures:
+   • 只有 + Essential Condition + 才 (能) + Desired Outcome
+     只有 + Essential Condition + 才 (能) + Desired Outcome
+   • Noun + 才 + Verb Phrase⋯⋯
+     Noun + 才 + Verb Phrase⋯⋯
+
+   Usage: 只有 (zhǐyǒu) means "only if," and is used with 才 (cái) to emphasize that only one course of action will bring about the desired outcome....
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+CATEGORY: Sentence Patterns
+────────────────────────────────────────────────────────────────────────────────
+
+16. Using ba sentences
+
+   Structures:
+   • Click to expand for details
+     Visit AllSet Learning Wiki
+
+   Examples:
+   • 我们
+     把
+     。
+   • 他
+     把
+     ？
+   • 我
+     把
+     。
+   • 阿姨
+     没有
+     。
+   • 我
+     没
+     。
+
+   Usage: The 把 (bǎ) sentence is a useful structure for constructing longer sentences which focus on the result or influence of an action. One of its key features is that it brings the object of the verb closer to the front of the sentence and precedes it with a 把. It's really common in Mandarin but can feel ...
+
+
+17. Using bei sentences
+
+   Structures:
+   • Subj. + 被 (+ Doer) + Verb + 了
+     Subj. + 被 (+ Doer) + Verb + 了
+
+   Examples:
+   • 他
+     。
+   • 他
+     。
+   • 她 的 想法
+     。
+   • 他
+     。
+   • 你
+     ！
+
+   Usage: 被 (bèi) sentences, which are called 被字句 (bèizìjù) in Chinese, are a key way to express the passive voice in modern Mandarin Chinese. In passive sentences, the object of an action becomes the subject of the sentence, and the "doer" of the action, which would have been the subject of the normal (activ...
+
+
+18. Expressing the more the more with yue yue
+
+   Structures:
+   • Subj. + 越 ⋯⋯ ，越 ⋯⋯
+     Subj. + 越 ⋯⋯ ，越 ⋯⋯
+   • What follows the first 越 is typically the reason why the second 越 phrase happens.
+     Subj. 1 + 越 ⋯⋯ ，Subj. 2 + 越 ⋯⋯
+   • 越 ⋯⋯ 越 + 不 ⋯⋯
+     越 ⋯⋯ 越 + 不 ⋯⋯
+   • Subj. + 越 + Verb + 越 + 想 + Verb
+     Subj. + 越 + Verb + 越 + 想 + Verb
+
+   Usage: More than "putting stuff" after two instances of 越 (yuè) in a sentence, there are a number of very specific patterns you will notice if you want to get more sophisticated with 越 (yuè) and go beyond using the simpler 越来越 (yuèláiyuè)....
+
+
+19. Expressing purpose with weile
+
+   Structures:
+   • 为了 ⋯⋯ ，Subj. ⋯⋯
+     为了 ⋯⋯ ，Subj. ⋯⋯
+   • ⋯⋯ 是 + 为了 / 因为 ⋯⋯
+     ⋯⋯ 是 + 为了 / 因为 ⋯⋯
+
+   Usage: 为了 (wèile) is most often used to indicate the purpose of an action or the person that will benefit from some act of kindness. In the "purpose" sense, it almost exactly corresponds to "in order to" or "for the purpose of" in English....
+
+
+20. Expressing every with question words
+
+   Structures:
+   • 谁 + 都 + Predicate
+     谁 + 都 + Predicate
+   • 哪儿 / 哪里 (+ Verb) + 都 + Predicate
+     哪儿 / 哪里 (+ Verb) + 都 + Predicate
+   • 什么时候 (+ Verb) + 都 + Predicate
+     什么时候 (+ Verb) + 都 + Predicate
+   • Verb + 多少 + 都 + Predicate
+     Verb + 多少 + 都 + Predicate
+   • 怎么 + Verb + 都 + Predicate
+     怎么 + Verb + 都 + Predicate
+
+   Usage: This grammar point is not about how to use 每 (měi) to mean "every," but rather how to combine question words with 都 (dōu) to make words and phrases like "everywhere" or "everyone." You may have learned this same pattern for expressing "everything," but now it's time to extend it....
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+CATEGORY: Comparisons
+────────────────────────────────────────────────────────────────────────────────
+
+21. Comparing cai and jiu
+
+   Structures:
+   • Subj + 才 + Verb + 就 + Verb Phrase
+     Subj + 才 + Verb + 就 + Verb Phrase
+
+   Usage: Both 才 (cái) and 就 (jiù) are adverbs that have to do with expressing time, and they are both placed before verbs. However, they typically have opposite effects on the tone of the sentence, with 才 (cái) implying a sense of lateness, and 就 (jiù) imparting a sense of earliness....
+
+
+22. Comparing gang and gangcai
+
+   Structures:
+   • Click to expand for details
+     Visit AllSet Learning Wiki
+
+   Usage: 刚 (gāng) and 刚才 (gāngcái) have similar meanings of "just (now)," but they differ on a few key uses....
+
+
+23. Basic comparisons with yiyang
+
+   Structures:
+   • This simple structure is used for stating that two things are the same:
+     Noun 1 + 跟 / 和 + Noun 2 + 一样
+   • To add an adjective into the mix, just place it after 一样 (yīyàng):
+     Noun 1 + 跟 / 和 + Noun 2 + 一样 + Adj.
+
+   Usage: Along with 比 (bǐ) and 没有 (méiyǒu), 一样 (yīyàng) is another way to make basic comparisons. However, 一样 (yīyàng) is used to express that two things are the same in some way....
+
+
+
+────────────────────────────────────────────────────────────────────────────────
+CATEGORY: Conjunctions
+────────────────────────────────────────────────────────────────────────────────
+
+24. Expressing or in statements
+
+   Structures:
+   • While 还是 (háishì) is used for "or" in questions, 或者 (huòzhě) is used for "or" in statements.
+     Possibility 1 + 或者 + Possibility 2
+
+   Usage: In English, "or" can be used to connect words when offering or considering choices ("do you want chicken or beef?"). It can also be used as an "or" statement ("it doesn't matter if we eat chicken or beef"), in Chinese, this is what 或者 (huòzhě) is used for....
+
+
+25. Offering choices with haishi
+
+   Structures:
+   • Option A + 还是 + Option B ?
+     Option A + 还是 + Option B ?
+   • You can take the structure above, add a subject and a verb, and create all kinds of questions with the following structure:
+     Subj. + Verb + Option A + 还是 + Option B ?
+
+   Usage: 还是 (háishì) is used in Chinese to provide options in a question. This is equivalent to one of our uses of "or" in English....
+
+
+
+
+Total grammar points: 25
+
+================================================================================

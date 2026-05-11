@@ -1,0 +1,1219 @@
+[
+  {
+    "category": "Sentence Patterns",
+    "points": [
+      {
+        "title": "Basic sentence order",
+        "structures": [
+          {
+            "pattern": "Subj. + Verb",
+            "explanation": "Simple subject-predicate structure with just two words"
+          },
+          {
+            "pattern": "Subj. + Verb + Obj.",
+            "explanation": "Subject-Verb-Object structure, same as English SVO word order"
+          }
+        ],
+        "examples": [
+          {
+            "chinese": "你们 吃。",
+            "pinyin": "Nǐmen chī.",
+            "english": "You eat."
+          },
+          {
+            "chinese": "他 笑。",
+            "pinyin": "Tā xiào.",
+            "english": "He laughs."
+          },
+          {
+            "chinese": "他们 吃 肉。",
+            "pinyin": "Tāmen chī ròu.",
+            "english": "They eat meat."
+          },
+          {
+            "chinese": "你 喝 茶 吗？",
+            "pinyin": "Nǐ hē chá ma?",
+            "english": "Do you drink tea?"
+          },
+          {
+            "chinese": "我 去 学校。",
+            "pinyin": "Wǒ qù xuéxiào.",
+            "english": "I go to school."
+          },
+          {
+            "chinese": "他 说 中文。",
+            "pinyin": "Tā shuō Zhōngwén.",
+            "english": "He speaks Chinese."
+          }
+        ],
+        "usage": "In its most basic form, Chinese word order is very similar to English word order. These similarities definitely have their limits, though; don't expect the two languages' word orders to stay consistent much beyond the very basic sentence orders.",
+        "relatedPoints": ["Word order", "Time words and word order", "Indicating location with \"zai\" before verbs"]
+      }
+    ]
+  },
+  {
+    "category": "Comparisons",
+    "points": [
+      {
+        "title": "Basic comparisons with \"bi\"",
+        "structures": [
+          {
+            "pattern": "Noun 1 + 比 + Noun 2 + Adj.",
+            "explanation": "To say that one thing is more adjective than another. The noun placed first is the one that comes out on top in the comparison."
+          },
+          {
+            "pattern": "Noun 1 + 比 + Noun 2 + 更 + Adj.",
+            "explanation": "Adding 更 (gèng) before the adjective means 'even more'. The implication is that while Noun 2 is already quite [adjective], Noun 1 is even more [adjective]."
+          }
+        ],
+        "examples": [
+          {
+            "chinese": "他 比 老师 聪明。",
+            "pinyin": "Tā bǐ lǎoshī cōngming.",
+            "english": "He is smarter than the teacher."
+          },
+          {
+            "chinese": "上海 比 纽约 大 吗？",
+            "pinyin": "Shànghǎi bǐ Niǔyuē dà ma?",
+            "english": "Is Shanghai bigger than New York?"
+          },
+          {
+            "chinese": "她 比 她 妈妈 漂亮。",
+            "pinyin": "Tā bǐ tā māma piàoliang.",
+            "english": "She is prettier than her mother."
+          },
+          {
+            "chinese": "星巴克 的 咖啡 比 这里 的 咖啡 贵。",
+            "pinyin": "Xīngbākè de kāfēi bǐ zhèlǐ de kāfēi guì.",
+            "english": "The coffee at Starbucks is more expensive than the coffee here."
+          },
+          {
+            "chinese": "我 哥哥 比 我 更 高。",
+            "pinyin": "Wǒ gēge bǐ wǒ gèng gāo.",
+            "english": "My big brother is even taller than me."
+          },
+          {
+            "chinese": "你 男朋友 比 我 男朋友 更 帅。",
+            "pinyin": "Nǐ nánpéngyou bǐ wǒ nánpéngyou gèng shuài.",
+            "english": "Your boyfriend is even more handsome than mine."
+          }
+        ],
+        "usage": "比 (bǐ) is used when two things are not the same. You could think of 比 (bǐ) as meaning 'than,' except that it sits between the two things being compared. Common mistakes: 1) 很 (hěn) can't be used in the comparison. 2) The adjective used should be positive, not negative. 3) 比 (bǐ) is not used with 一样 (yīyàng).",
+        "negativeForm": {
+          "explanation": "For negative comparisons, use 没有 (méiyǒu) instead of 比 (bǐ)"
+        },
+        "relatedPoints": ["Basic comparisons with \"meiyou\"", "Basic comparisons with \"bu bi\"", "Expressing \"even more\" with \"geng\" or \"hai\""]
+      },
+      {
+        "title": "Basic comparisons with \"yiyang\"",
+        "structures": [
+          {
+            "pattern": "Noun 1 + 跟 / 和 + Noun 2 + 一样",
+            "explanation": "This simple structure is used for stating that two things are the same in some way"
+          },
+          {
+            "pattern": "Noun 1 + 跟 / 和 + Noun 2 + 一样 + Adj.",
+            "explanation": "To add an adjective into the mix, just place it after 一样 (yīyàng). This describes Noun 1 as being as adjective as Noun 2."
+          }
+        ],
+        "examples": [
+          {
+            "chinese": "我 和 你 一样。",
+            "pinyin": "Wǒ hé nǐ yīyàng.",
+            "english": "I am the same as you."
+          },
+          {
+            "chinese": "他 的 性格 跟 他 妈妈 一样。",
+            "pinyin": "Tā de xìnggé gēn tā māma yīyàng.",
+            "english": "He has the same personality as his mom."
+          },
+          {
+            "chinese": "北京 的 天气 和 上海 不 一样。",
+            "pinyin": "Běijīng de tiānqì hé Shànghǎi bù yīyàng.",
+            "english": "The weather in Beijing and the weather in Shanghai are not alike."
+          },
+          {
+            "chinese": "你家 跟 我家 一样 大。",
+            "pinyin": "Nǐ jiā gēn wǒ jiā yīyàng dà.",
+            "english": "Your house is just as big as mine."
+          },
+          {
+            "chinese": "她 和 她 哥哥 一样 高。",
+            "pinyin": "Tā hé tā gēge yīyàng gāo.",
+            "english": "She and her older brother are equally tall."
+          },
+          {
+            "chinese": "你 跟 老板 一样 忙 吗？",
+            "pinyin": "Nǐ gēn lǎobǎn yīyàng máng ma?",
+            "english": "Are you as busy as the boss is?"
+          }
+        ],
+        "usage": "Along with 比 (bǐ) and 没有 (méiyǒu), 一样 (yīyàng) is another way to make basic comparisons. However, 一样 (yīyàng) is used to express that two things are the same in some way.",
+        "relatedPoints": ["Basic comparisons with \"bi\"", "Basic comparisons with \"meiyou\"", "Expressing \"compared with\" using \"gen\""]
+      }
+    ]
+  },
+  {
+    "category": "Numbers and Measure Words",
+    "points": [
+      {
+        "title": "Ordinal numbers with \"di\"",
+        "structures": [
+          {
+            "pattern": "第 + Number",
+            "explanation": "This character is simply placed in front of the number to make it ordinal"
+          },
+          {
+            "pattern": "第 + Number + Measure Word + Noun",
+            "explanation": "You can add in a measure word and a noun to make the structure fuller"
+          }
+        ],
+        "examples": [
+          {
+            "chinese": "第 一",
+            "pinyin": "dì-yī",
+            "english": "The first"
+          },
+          {
+            "chinese": "第 二",
+            "pinyin": "dì-èr",
+            "english": "The second"
+          },
+          {
+            "chinese": "第 三",
+            "pinyin": "dì-sān",
+            "english": "The third"
+          },
+          {
+            "chinese": "我 是 第 一 个 到 公司 的 人。",
+            "pinyin": "Wǒ shì dì-yī gè dào gōngsī de rén.",
+            "english": "I'm the first person that came to the office."
+          },
+          {
+            "chinese": "小李 是 她 的 第 三 个 男朋友。",
+            "pinyin": "Xiǎo Lǐ shì tā de dì-sān gè nánpéngyou.",
+            "english": "Little Li is her third boyfriend."
+          },
+          {
+            "chinese": "第 二 行 第 五 个 汉字 怎么 读？",
+            "pinyin": "Dì-èr háng dì-wǔ gè Hànzì zěnme dú?",
+            "english": "How do you read the fifth character from the second line?"
+          },
+          {
+            "chinese": "第 一 天，我们 在 宾馆 里。",
+            "pinyin": "Dì-yī tiān, wǒmen zài bīnguǎn lǐ.",
+            "english": "On the first day, we will be in the hotel."
+          },
+          {
+            "chinese": "这 是 我 第 一 次 去 北京。",
+            "pinyin": "Zhè shì wǒ dì-yī cì qù Běijīng.",
+            "english": "This is my first time going to Beijing."
+          }
+        ],
+        "usage": "In English, there are four different suffixes for ordinal numbers: -st, -nd, -rd and -th. Chinese makes things a lot simpler by using one prefix for all ordinal numbers: 第 (dì).",
+        "exceptions": "Note that some nouns can form ordinals without 第 (dì). With these, the number can be used directly. For example, 七楼 (qī lóu) is 'the seventh floor'.",
+        "relatedPoints": ["Measure words for counting"]
+      },
+      {
+        "title": "Measure words for counting",
+        "structures": [
+          {
+            "pattern": "Number + Measure Word + Noun",
+            "explanation": "Whenever you talk about the quantity of something in Chinese, you need a measure word. All nouns are mass nouns in Chinese so they all need measure words."
+          }
+        ],
+        "examples": [
+          {
+            "chinese": "一 个 人",
+            "pinyin": "yī gè rén",
+            "english": "a person"
+          },
+          {
+            "chinese": "两 只 猫",
+            "pinyin": "liǎng zhī māo",
+            "english": "two cats"
+          },
+          {
+            "chinese": "三 条 鱼",
+            "pinyin": "sān tiáo yú",
+            "english": "three fish"
+          },
+          {
+            "chinese": "四 杯 牛奶",
+            "pinyin": "sì bēi niúnǎi",
+            "english": "four glasses of milk"
+          },
+          {
+            "chinese": "五 瓶 水",
+            "pinyin": "wǔ píng shuǐ",
+            "english": "five bottles of water"
+          },
+          {
+            "chinese": "六 块 巧克力",
+            "pinyin": "liù kuài qiǎokèlì",
+            "english": "six pieces of chocolate"
+          },
+          {
+            "chinese": "一 条 狗",
+            "pinyin": "yī tiáo gǒu",
+            "english": "a dog"
+          },
+          {
+            "chinese": "一 条 河",
+            "pinyin": "yī tiáo hé",
+            "english": "a river"
+          }
+        ],
+        "usage": "English does actually have measure words, it's just that most nouns usually don't need them. In English, most nouns are count nouns. In Chinese, all nouns are mass nouns so they all need measure words. Different nouns are associated with different measure words.",
+        "relatedPoints": ["Measure words for verbs", "Measure words to differentiate"]
+      },
+      {
+        "title": "Measure words in quantity questions",
+        "structures": [
+          {
+            "pattern": "Subj. + Verb + 几 + Measure Word + Noun？",
+            "explanation": "You can use the quantity question word 几 (jǐ) instead of a number to ask about quantity with measure words. Used for asking about small numbers."
+          },
+          {
+            "pattern": "Subj. + Verb + 多少 + Measure Word + Noun？",
+            "explanation": "When the number is not certain but you assume it's definitely more than ten, it's better to ask the question with 多少 (duōshao) instead of 几 (jǐ)."
+          }
+        ],
+        "examples": [
+          {
+            "chinese": "他 有 几 个 孩子？",
+            "pinyin": "Tā yǒu jǐ gè háizi?",
+            "english": "How many kids does he have?"
+          },
+          {
+            "chinese": "你 家 有 几 个 房间？",
+            "pinyin": "Nǐ jiā yǒu jǐ gè fángjiān?",
+            "english": "How many rooms are there in your house?"
+          },
+          {
+            "chinese": "你 带 了 几 件 衣服？",
+            "pinyin": "Nǐ dài le jǐ jiàn yīfu?",
+            "english": "How many pieces of clothing have you brought?"
+          },
+          {
+            "chinese": "你 去 过 多少 个 国家？",
+            "pinyin": "Nǐ qù guo duōshao gè guójiā?",
+            "english": "How many countries have you been to?"
+          },
+          {
+            "chinese": "你们 班 有 多少 个 学生？",
+            "pinyin": "Nǐmen bān yǒu duōshao gè xuéshēng?",
+            "english": "How many students are there in your class?"
+          },
+          {
+            "chinese": "上海 有 多少 个 外国 公司？",
+            "pinyin": "Shànghǎi yǒu duōshao gè wàiguó gōngsī?",
+            "english": "How many foreign companies are there in Shanghai?"
+          }
+        ],
+        "usage": "Quantity questions are phrases for asking questions like 'how much?' or 'how many?' You'll need to use the question word 几 (jǐ) or 多少 (duōshao) with measure words for this.",
+        "relatedPoints": ["Measure words to differentiate", "Measure words for counting"]
+      },
+      {
+        "title": "Measure word \"ge\"",
+        "structures": [
+          {
+            "pattern": "Number + 个 + Noun",
+            "explanation": "The general structure for 个 (gè) and measure words in general. Any time you want to state how many of a noun in Chinese, you probably need a measure word."
+          },
+          {
+            "pattern": "Verb + 个 + Noun",
+            "explanation": "If the number is one (1), you can omit it and use 个 (gè) by itself. This is similar to 'a' or 'an' in English."
+          }
+        ],
+        "examples": [
+          {
+            "chinese": "一 个 人",
+            "pinyin": "yī gè rén",
+            "english": "one person"
+          },
+          {
+            "chinese": "四 个 朋友",
+            "pinyin": "sì gè péngyou",
+            "english": "four friends"
+          },
+          {
+            "chinese": "三 个 苹果 手机",
+            "pinyin": "sān gè Píngguǒ shǒujī",
+            "english": "three iPhones"
+          },
+          {
+            "chinese": "五 个 星期",
+            "pinyin": "wǔ gè xīngqī",
+            "english": "five weeks"
+          },
+          {
+            "chinese": "他 是 个 老外。",
+            "pinyin": "Tā shì gè lǎowài.",
+            "english": "He is a foreigner."
+          },
+          {
+            "chinese": "我 有 个 儿子。",
+            "pinyin": "Wǒ yǒu gè érzi.",
+            "english": "I have a son."
+          },
+          {
+            "chinese": "她 是 个 好 老师。",
+            "pinyin": "Tā shì gè hǎo lǎoshī.",
+            "english": "She is a good teacher."
+          }
+        ],
+        "usage": "个 (gè) is the most commonly used measure word. It can be used in a pinch for any noun if you can't think of a more precise measure word. Also, for many nouns, 个 (gè) is the only correct measure word.",
+        "relatedPoints": ["Counting money", "Measure words in quantity questions", "Measure words for counting"]
+      },
+      {
+        "title": "Approximating with sequential numbers",
+        "structures": [
+          {
+            "pattern": "Number + (Number + 1)",
+            "explanation": "An easy way to express approximate numbers is to use two sequential numbers in a row. This is similar to saying 'x or y' or 'about x' in English."
+          }
+        ],
+        "examples": [
+          {
+            "chinese": "一 两 天",
+            "pinyin": "yī liǎng tiān",
+            "english": "one or two days"
+          },
+          {
+            "chinese": "三 四 个 人",
+            "pinyin": "sān sì gè rén",
+            "english": "three or four people"
+          },
+          {
+            "chinese": "老板 昨天 喝 了 七 八 瓶 胡萝卜 汁。",
+            "pinyin": "Lǎobǎn zuótiān hē le qī bā píng húluóbo zhī.",
+            "english": "The boss drank 7 or 8 bottles of carrot juice yesterday."
+          },
+          {
+            "chinese": "我 等 了 你 三 四 个 小时。",
+            "pinyin": "Wǒ děng le nǐ sān sì gè xiǎoshí.",
+            "english": "I waited for you for three or four hours."
+          },
+          {
+            "chinese": "他们 家 的 孩子 五 六 岁 了 吧。",
+            "pinyin": "Tāmen jiā de háizi wǔ liù suì le ba.",
+            "english": "Their child is about five or six years old."
+          },
+          {
+            "chinese": "这 件 衣服 只 要 七 八 十 块 钱。",
+            "pinyin": "Zhè jiàn yīfu zhǐ yào qī bā shí kuài qián.",
+            "english": "This clothing only costs seventy to eighty kuai."
+          }
+        ],
+        "usage": "An easy way to express approximate numbers is to use two sequential numbers in a row.",
+        "relatedPoints": ["Indicating a number in excess", "Measure words for counting"]
+      },
+      {
+        "title": "Intensifying with \"duo\"",
+        "structures": [
+          {
+            "pattern": "Subj. + 多 + Adj.",
+            "explanation": "You can use 多 (duō) to intensify adjectives. This is used for excited exclamations."
+          }
+        ],
+        "examples": [
+          {
+            "chinese": "一个人 多 好！",
+            "pinyin": "Yīgèrén duō hǎo!",
+            "english": "It's so nice being alone!"
+          },
+          {
+            "chinese": "你 女儿 多 聪明 啊！",
+            "pinyin": "Nǐ nǚér duō cōngming a!",
+            "english": "Your daughter is so smart!"
+          },
+          {
+            "chinese": "今天 天气 多 舒服！",
+            "pinyin": "Jīntiān tiānqì duō shūfu!",
+            "english": "Today's weather is so nice!"
+          },
+          {
+            "chinese": "学 中文 多 有意思 啊！",
+            "pinyin": "Xué Zhōngwén duō yǒu yìsi a!",
+            "english": "Studying Chinese is so interesting!"
+          },
+          {
+            "chinese": "坐 地铁 多 方便！",
+            "pinyin": "Zuò dìtiě duō fāngbiàn!",
+            "english": "How convenient it is to take the metro!"
+          },
+          {
+            "chinese": "你 男朋友 多 帅 啊！",
+            "pinyin": "Nǐ nánpéngyou duō shuài a!",
+            "english": "Your boyfriend is so handsome!"
+          }
+        ],
+        "usage": "As well as asking about degree, you can also use 多 (duō) to intensify adjectives. 多 (duō) can be compared to 很 (hěn) in this case. However 很 (hěn) is also used to make simple 'noun + adjective' sentences, whereas 多 (duō) is used only for excited exclamations.",
+        "relatedPoints": ["Adjectives with \"name\" and \"zheme\"", "Positive adjectives with \"-ji le\"", "Asking about degree with \"duo\""]
+      },
+      {
+        "title": "Counting money",
+        "structures": [
+          {
+            "pattern": "Subj. + 多少钱？",
+            "explanation": "Before you learn how to count money in Chinese, make sure you know how to ask 'how much money' when you go shopping in China."
+          },
+          {
+            "pattern": "Number + 块 + Number + 毛",
+            "explanation": "Chinese has a specific structure for talking about quantities for money. The first number is the amount of whole RMB (or dollars etc.), and the second is the amount of smaller units (e.g. cents)."
+          }
+        ],
+        "examples": [
+          {
+            "chinese": "多少 钱？",
+            "pinyin": "Duōshao qián?",
+            "english": "How much?"
+          },
+          {
+            "chinese": "你 的 手机 多少 钱？",
+            "pinyin": "Nǐ de shǒujī duōshao qián?",
+            "english": "How much was your cell phone?"
+          },
+          {
+            "chinese": "这 件 衣服 多少 钱？",
+            "pinyin": "Zhè jiàn yīfu duōshao qián?",
+            "english": "How much is this clothing?"
+          },
+          {
+            "chinese": "两 块 五 毛",
+            "pinyin": "liǎng kuài wǔ máo",
+            "english": "two kuai five mao (2.5)"
+          },
+          {
+            "chinese": "三 块 八 毛",
+            "pinyin": "sān kuài bā máo",
+            "english": "three kuai eight mao (3.8)"
+          },
+          {
+            "chinese": "两 块 五",
+            "pinyin": "liǎng kuài wǔ",
+            "english": "two kuai five mao (2.5)"
+          },
+          {
+            "chinese": "三 块",
+            "pinyin": "sān kuài",
+            "english": "three kuai"
+          }
+        ],
+        "usage": "块 (kuài) is the more common, informal way to talk about money. More formally you can use 元 (yuán) in exactly the same way. This is similar to the difference between 'dollars' and 'bucks' in American English. If the smaller units are only in tens, you can just say the number of tens. So '3.8 RMB' is 三块八 (sān kuài bā).",
+        "relatedPoints": ["Indicating a number in excess", "Approximating with sequential numbers"]
+      }
+    ]
+  },
+  {
+    "category": "Verbs",
+    "points": [
+      {
+        "title": "Expressing actions in progress with \"zai\"",
+        "structures": [
+          {
+            "pattern": "Subj. + 在 + Verb + Obj.",
+            "explanation": "Basic pattern for expressing ongoing action"
+          },
+          {
+            "pattern": "Subj. + 正在 + Verb + Obj.",
+            "explanation": "Using 正在 (zhèngzài) instead of just 在 (zài) puts a little more emphasis on an action that is in progress right now"
+          }
+        ],
+        "examples": [
+          {
+            "chinese": "她 在 看 书。",
+            "pinyin": "Tā zài kànshū.",
+            "english": "She is reading."
+          },
+          {
+            "chinese": "妈妈 在 打 电话。",
+            "pinyin": "Māma zài dǎ diànhuà.",
+            "english": "Mom is making a phone call."
+          },
+          {
+            "chinese": "谁 在 里面 洗澡？",
+            "pinyin": "Shéi zài lǐmiàn xǐzǎo?",
+            "english": "Who is taking a shower in there?"
+          },
+          {
+            "chinese": "阿姨 正在 打扫 我们 的 房间。",
+            "pinyin": "Āyí zhèngzài dǎsǎo wǒmen de fángjiān.",
+            "english": "The cleaning lady is cleaning our room right now."
+          },
+          {
+            "chinese": "我 现在 在 上班，不方便 离开。",
+            "pinyin": "Wǒ xiànzài zài shàngbān, bù fāngbiàn líkāi.",
+            "english": "I am working now. It's not convenient for me to leave."
+          },
+          {
+            "chinese": "你 正在 开车，不 可以 玩 手机。",
+            "pinyin": "Nǐ zhèngzài kāichē, bù kěyǐ wán shǒujī.",
+            "english": "You're driving right now; you can't play with your cell phone."
+          }
+        ],
+        "usage": "在 (zài) and 正在 (zhèngzài) can be used as auxiliary verbs to express that an action is ongoing or in progress. This is often the equivalent of present continuous in English. There is no need to worry too much about when to use 在 (zài) or 正在 (zhèngzài), since they basically mean the same thing. 正在 (zhèngzài) usually shows that the action is in progress (right now).",
+        "relatedPoints": ["Aspect particle \"zhe\"", "Expressing actions in progress (full form)"]
+      },
+      {
+        "title": "Expressing existence in a place with \"zai\"",
+        "structures": [
+          {
+            "pattern": "Subj. + 在 + Place",
+            "explanation": "The verb 在 (zài) is used to express existence in a place. English does not have a verb exclusively for this purpose, and instead uses 'to be' with a preposition. In Chinese, 在 (zài) can cover both of these roles."
+          }
+        ],
+        "examples": [
+          {
+            "chinese": "我 在 上海。",
+            "pinyin": "Wǒ zài Shànghǎi.",
+            "english": "I'm in Shanghai."
+          },
+          {
+            "chinese": "他们 在 英国。",
+            "pinyin": "Tāmen zài Yīngguó.",
+            "english": "They're in England."
+          },
+          {
+            "chinese": "老板 在 外面。",
+            "pinyin": "Lǎobǎn zài wàimiàn.",
+            "english": "The boss is outside."
+          },
+          {
+            "chinese": "他 不 在 学校。",
+            "pinyin": "Tā bù zài xuéxiào.",
+            "english": "He's not at school."
+          },
+          {
+            "chinese": "她 现在 在 家 吗？",
+            "pinyin": "Tā xiànzài zài jiā ma?",
+            "english": "Is she at home now?"
+          },
+          {
+            "chinese": "你 在 公司 吗？",
+            "pinyin": "Nǐ zài gōngsī ma?",
+            "english": "Are you at the office?",
+            "note": "Literally, 'Are you at the company?'"
+          },
+          {
+            "chinese": "谁 在 楼上？",
+            "pinyin": "Shéi zài lóushàng?",
+            "english": "Who is upstairs?"
+          }
+        ],
+        "usage": "Remember that you don't need another verb in this construction. It can be tempting to try use 是 (shì), as English uses 'to be,' but this is not correct. 在 (zài) is the only verb needed.",
+        "relatedPoints": ["Indicating location with \"zai\" before verbs", "Special cases of \"zai\" following verbs", "Expressing location with \"zai...shang/xia/li\""]
+      },
+      {
+        "title": "Reduplication of verbs",
+        "structures": [
+          {
+            "pattern": "Subj. + Verb + Verb",
+            "explanation": "In Chinese, verbs can be reduplicated to indicate that they happen briefly or 'a little bit.' Chinese grammar books frequently refer to the reduplication of a single-character word as a 'AA' pattern."
+          },
+          {
+            "pattern": "Verb + 一 + Verb",
+            "explanation": "Another way to reduplicate verbs is to insert 一 (yī)"
+          }
+        ],
+        "examples": [
+          {
+            "chinese": "你 看看。",
+            "pinyin": "Nǐ kànkan.",
+            "english": "Take a little look."
+          },
+          {
+            "chinese": "我 试 试。",
+            "pinyin": "Wǒ shìshi.",
+            "english": "I'll give it a try."
+          },
+          {
+            "chinese": "说 说 你 的 想法。",
+            "pinyin": "Shuōshuo nǐ de xiǎngfǎ.",
+            "english": "Talk a little bit about your ideas."
+          },
+          {
+            "chinese": "出去 玩 玩 吧！",
+            "pinyin": "Chūqù wánwan ba!",
+            "english": "Go out and have fun!"
+          },
+          {
+            "chinese": "别 生气 了，笑 一 笑！",
+            "pinyin": "Bié shēngqì le, xiào yī xiào!",
+            "english": "Don't be mad, gimme a smile!"
+          },
+          {
+            "chinese": "你 去 问 一 问 他们 厕所 在 哪里。",
+            "pinyin": "Nǐ qù wèn yī wèn tāmen cèsuǒ zài nǎlǐ.",
+            "english": "Go and ask them where the bathroom is."
+          },
+          {
+            "chinese": "我 可以 用 一 用 你 的 电脑 吗？",
+            "pinyin": "Wǒ kěyǐ yòng yī yòng nǐ de diànnǎo ma?",
+            "english": "Can I use your computer for a little bit?"
+          }
+        ],
+        "usage": "One of the fun things about Chinese is that when speaking, you can repeat a verb to express 'a little bit' or 'briefly.' This is called reduplication. It creates a casual tone, and a sense that whatever the action is, it's not going to take long. Using this kind of structure lightens the mood and seriousness of the question.",
+        "relatedPoints": ["Softening speech with \"ba\""]
+      }
+    ]
+  },
+  {
+    "category": "Prepositions",
+    "points": [
+      {
+        "title": "Expressing \"from… to…\" with \"cong… dao…\"",
+        "structures": [
+          {
+            "pattern": "从 + Time 1 + 到 + Time 2",
+            "explanation": "Used for expressing time periods from one time to another"
+          },
+          {
+            "pattern": "从 + Place 1 + 到 + Place 2",
+            "explanation": "Used for expressing movement or distance from one place to another"
+          }
+        ],
+        "examples": [
+          {
+            "chinese": "从2004年到2008年",
+            "pinyin": "cóng èr-líng-líng-sì nián dào èr-líng-líng-bā nián",
+            "english": "from 2004 to 2008"
+          },
+          {
+            "chinese": "从酒店到机场不太远。",
+            "pinyin": "Cóng jiǔdiàn dào jīchǎng bù tài yuǎn.",
+            "english": "From the hotel to the airport is not too far."
+          },
+          {
+            "chinese": "从上海到北京",
+            "pinyin": "cóng Shànghǎi dào Běijīng",
+            "english": "from Shanghai to Beijing"
+          },
+          {
+            "chinese": "从早上到晚上",
+            "pinyin": "cóng zǎoshang dào wǎnshang",
+            "english": "from morning to evening"
+          }
+        ],
+        "usage": "This pattern is used to express a range, whether it be time or place.",
+        "relatedPoints": []
+      }
+    ]
+  },
+  {
+    "category": "Auxiliary Verbs",
+    "points": [
+      {
+        "title": "Auxiliary verb \"hui\" for \"will\"",
+        "structures": [
+          {
+            "pattern": "Subj. + 会 + Verb + Obj.",
+            "explanation": "Basic affirmative structure using 会 (huì) to express future action or 'will'"
+          },
+          {
+            "pattern": "Subj. + 不 + 会 + Verb",
+            "explanation": "Negative structure for 'will not'"
+          }
+        ],
+        "examples": [
+          {
+            "chinese": "明天 你 会 来 吗？",
+            "pinyin": "Míngtiān nǐ huì lái ma?",
+            "english": "Will you come tomorrow?"
+          },
+          {
+            "chinese": "他 会 来 看 你 吗？",
+            "pinyin": "Tā huì lái kàn nǐ ma?",
+            "english": "Will he come to see you?"
+          },
+          {
+            "chinese": "明天 会 下雨 吗？",
+            "pinyin": "Míngtiān huì xiàyǔ ma?",
+            "english": "Will it rain tomorrow?"
+          },
+          {
+            "chinese": "我 会 想 你 的。",
+            "pinyin": "Wǒ huì xiǎng nǐ de.",
+            "english": "I will miss you."
+          },
+          {
+            "chinese": "我们 不 会 告诉 你。",
+            "pinyin": "Wǒmen bù huì gàosu nǐ.",
+            "english": "We won't tell you."
+          },
+          {
+            "chinese": "他 不 会 来。",
+            "pinyin": "Tā bù huì lái.",
+            "english": "He won't come."
+          }
+        ],
+        "usage": "会 (huì) is an auxiliary verb, which means it's used together with other verbs. It has multiple meanings, and here it's being used to express a future action that will happen.",
+        "relatedPoints": ["Expressing 'will' with 'hui'", "Auxiliary verb 'yao'"]
+      },
+      {
+        "title": "Auxiliary verb \"yao\" and its multiple meanings",
+        "structures": [
+          {
+            "pattern": "Subj. + 要 + Noun",
+            "explanation": "Used to express 'want' with a noun"
+          },
+          {
+            "pattern": "Subj. + 要 + Verb",
+            "explanation": "Has multiple meanings: 'want to', 'need to', or 'going to' depending on context"
+          }
+        ],
+        "examples": [
+          {
+            "chinese": "我 要 一 杯 水。",
+            "pinyin": "Wǒ yào yī bēi shuǐ.",
+            "english": "I want a cup of water.",
+            "note": "Want (noun)"
+          },
+          {
+            "chinese": "我 要 跟 你 一起 去。",
+            "pinyin": "Wǒ yào gēn nǐ yīqǐ qù.",
+            "english": "I want to go with you.",
+            "note": "Want to (verb)"
+          },
+          {
+            "chinese": "你 要 早点 睡觉。",
+            "pinyin": "Nǐ yào zǎo diǎn shuìjiào.",
+            "english": "You need to go to bed earlier.",
+            "note": "Need to"
+          },
+          {
+            "chinese": "星期五 我们 要 开会。",
+            "pinyin": "Xīngqīwǔ wǒmen yào kāihuì.",
+            "english": "We are going to have a meeting on Friday.",
+            "note": "Going to"
+          },
+          {
+            "chinese": "我 要 喝 咖啡。",
+            "pinyin": "Wǒ yào hē kāfēi.",
+            "english": "I want to drink coffee."
+          },
+          {
+            "chinese": "他 要 学 中文。",
+            "pinyin": "Tā yào xué Zhōngwén.",
+            "english": "He wants to study Chinese."
+          }
+        ],
+        "usage": "要 (yào) is an auxiliary verb that has several different meanings. The four main meanings are: 1) want (with noun), 2) want to (with verb), 3) need to, and 4) going to. Context usually makes it clear which meaning is intended.",
+        "relatedPoints": ["Wanting to do something with 'yao'", "Expressing 'be going to' with 'yao'"]
+      },
+      {
+        "title": "Expressing \"would like to\" with \"xiang\"",
+        "structures": [
+          {
+            "pattern": "Subj. + 想 + Verb",
+            "explanation": "Basic structure for expressing 'would like to' or 'want to'"
+          },
+          {
+            "pattern": "Subj. + 不想 + Verb",
+            "explanation": "Negative form for 'don't want to'"
+          }
+        ],
+        "examples": [
+          {
+            "chinese": "我 想 去。",
+            "pinyin": "Wǒ xiǎng qù.",
+            "english": "I want to go."
+          },
+          {
+            "chinese": "你 想 喝 什么？",
+            "pinyin": "Nǐ xiǎng hē shénme?",
+            "english": "What do you want to drink?"
+          },
+          {
+            "chinese": "我 想 睡觉。",
+            "pinyin": "Wǒ xiǎng shuìjiào.",
+            "english": "I want to sleep."
+          },
+          {
+            "chinese": "你 想 家 吗？",
+            "pinyin": "Nǐ xiǎng jiā ma?",
+            "english": "Do you miss home?"
+          },
+          {
+            "chinese": "我 不想 工作。",
+            "pinyin": "Wǒ bù xiǎng gōngzuò.",
+            "english": "I don't want to work."
+          }
+        ],
+        "usage": "想 (xiǎng) is an auxiliary verb that expresses a desire to do something or thinking of someone. The negative is formed with 不想 (bù xiǎng).",
+        "relatedPoints": ["Wanting to do something with 'yao'", "Comparing 'yao' and 'xiang'"]
+      },
+      {
+        "title": "Expressing \"must\" with \"dei\"",
+        "structures": [
+          {
+            "pattern": "Subj. + 得 + Verb Phrase",
+            "explanation": "Used to express necessity or obligation, meaning 'must' or 'have to'"
+          }
+        ],
+        "examples": [
+          {
+            "chinese": "我们 得 走 了。",
+            "pinyin": "Wǒmen děi zǒu le.",
+            "english": "We have to leave now."
+          },
+          {
+            "chinese": "你 得 帮 他。",
+            "pinyin": "Nǐ děi bāng tā.",
+            "english": "You must help him."
+          },
+          {
+            "chinese": "明天 我 得 上班。",
+            "pinyin": "Míngtiān wǒ děi shàngbān.",
+            "english": "I have to work tomorrow."
+          },
+          {
+            "chinese": "今天 你 得 早点 回家。",
+            "pinyin": "Jīntiān nǐ děi zǎo diǎn huí jiā.",
+            "english": "Today you need to go home earlier."
+          },
+          {
+            "chinese": "我 得 去 开会。",
+            "pinyin": "Wǒ děi qù kāihuì.",
+            "english": "I have to go to a meeting."
+          },
+          {
+            "chinese": "他 得 做 作业。",
+            "pinyin": "Tā děi zuò zuòyè.",
+            "english": "He has to do homework."
+          },
+          {
+            "chinese": "你 得 听 老师 的 话。",
+            "pinyin": "Nǐ děi tīng lǎoshī de huà.",
+            "english": "You must listen to the teacher."
+          },
+          {
+            "chinese": "我们 得 快点。",
+            "pinyin": "Wǒmen děi kuài diǎn.",
+            "english": "We have to hurry up."
+          }
+        ],
+        "usage": "得 (děi) is an auxiliary verb expressing necessity or obligation, similar to 'must' or 'have to' in English.",
+        "relatedPoints": ["Auxiliary verb 'yao'", "Expressing permission with 'keyi'"]
+      },
+      {
+        "title": "Negative commands with \"buyao\"",
+        "structures": [
+          {
+            "pattern": "不要 + Verb",
+            "explanation": "Used to express negative commands or prohibitions, meaning 'don't' or 'must not'"
+          }
+        ],
+        "examples": [
+          {
+            "chinese": "不要 走。",
+            "pinyin": "Bùyào zǒu.",
+            "english": "Don't leave."
+          },
+          {
+            "chinese": "不要 哭。",
+            "pinyin": "Bùyào kū.",
+            "english": "Don't cry."
+          },
+          {
+            "chinese": "不要 说 英文。",
+            "pinyin": "Bùyào shuō Yīngwén.",
+            "english": "Don't speak English."
+          },
+          {
+            "chinese": "不要 打 我。",
+            "pinyin": "Bùyào dǎ wǒ.",
+            "english": "Don't hit me."
+          },
+          {
+            "chinese": "不要 笑。",
+            "pinyin": "Bùyào xiào.",
+            "english": "Don't laugh."
+          },
+          {
+            "chinese": "不要 吃。",
+            "pinyin": "Bùyào chī.",
+            "english": "Don't eat."
+          },
+          {
+            "chinese": "不要 喝。",
+            "pinyin": "Bùyào hē.",
+            "english": "Don't drink."
+          },
+          {
+            "chinese": "不要 告诉 他。",
+            "pinyin": "Bùyào gàosu tā.",
+            "english": "Don't tell him."
+          }
+        ],
+        "usage": "不要 (bùyào) is used to express negative commands. It's the polite way to tell someone not to do something.",
+        "relatedPoints": ["Negative commands with 'bie'", "Expressing 'stop doing' with 'bie...le'"]
+      }
+    ]
+  },
+  {
+    "category": "Complements",
+    "points": [
+      {
+        "title": "Result complement \"-wan\" for finishing",
+        "structures": [
+          {
+            "pattern": "Verb + 完",
+            "explanation": "Basic usage indicating the completion of an action"
+          },
+          {
+            "pattern": "Verb + 完 + 了",
+            "explanation": "Indicates that an action has been completed (past tense completion)"
+          },
+          {
+            "pattern": "Verb + 完 + Obj. + 了",
+            "explanation": "When there's an object, it goes between 完 and 了"
+          }
+        ],
+        "examples": [
+          {
+            "chinese": "我 说 完 了。",
+            "pinyin": "Wǒ shuō wán le.",
+            "english": "I am finished talking."
+          },
+          {
+            "chinese": "你 吃 完 了 吗？",
+            "pinyin": "Nǐ chī wán le ma?",
+            "english": "Are you finished eating?"
+          },
+          {
+            "chinese": "我 做 完 作业 了。",
+            "pinyin": "Wǒ zuò wán zuòyè le.",
+            "english": "I finished doing my homework."
+          },
+          {
+            "chinese": "你 看 完 这 本 书 了 吗？",
+            "pinyin": "Nǐ kàn wán zhè běn shū le ma?",
+            "english": "Have you finished reading this book?"
+          }
+        ],
+        "usage": "完 (wán) is a result complement that indicates the completion of an action. The basic structure is Verb + 完, which indicates that the action has been finished or completed. When there's an object, the structure is Verb + 完 + Object + 了.",
+        "relatedPoints": ["Result complements", "Result complements '-dao' and '-jian'"]
+      }
+    ]
+  },
+  {
+    "category": "Question Forms",
+    "points": [
+      {
+        "title": "Questions with \"ne\"",
+        "structures": [
+          {
+            "pattern": "Topic + 呢？",
+            "explanation": "Used for general questions, often meaning 'What about...?' or 'How about...?'"
+          },
+          {
+            "pattern": "Missing item + 呢？",
+            "explanation": "Used to ask 'where' about something that's missing or should be present"
+          }
+        ],
+        "examples": [
+          {
+            "chinese": "你 呢？",
+            "pinyin": "Nǐ ne?",
+            "english": "What about you?"
+          },
+          {
+            "chinese": "爸爸 呢？",
+            "pinyin": "Bàba ne?",
+            "english": "What about dad?"
+          },
+          {
+            "chinese": "我 喝 咖啡，你 呢？",
+            "pinyin": "Wǒ hē kāfēi, nǐ ne?",
+            "english": "I'll have coffee. What about you?"
+          },
+          {
+            "chinese": "钱 呢？",
+            "pinyin": "Qián ne?",
+            "english": "Where's the money?"
+          },
+          {
+            "chinese": "我 的 书 呢？",
+            "pinyin": "Wǒ de shū ne?",
+            "english": "Where's my book?"
+          },
+          {
+            "chinese": "妈妈 呢？",
+            "pinyin": "Māma ne?",
+            "english": "Where's mom?"
+          },
+          {
+            "chinese": "我 的 手机 呢？",
+            "pinyin": "Wǒ de shǒujī ne?",
+            "english": "Where's my cell phone?"
+          },
+          {
+            "chinese": "老师 呢？",
+            "pinyin": "Lǎoshī ne?",
+            "english": "Where's the teacher?"
+          }
+        ],
+        "usage": "呢 (ne) has two main uses in questions: 1) Following a topic to ask 'What about...?', and 2) Following a noun to ask 'Where is...?' when something is missing or expected to be present.",
+        "relatedPoints": ["Modal particle 'ne'", "Tag questions with 'ma'"]
+      },
+      {
+        "title": "Tag questions with \"ma\"",
+        "structures": [
+          {
+            "pattern": "Statement + 好 / 对 / 是 / 可以 + 吗？",
+            "explanation": "Used to create tag questions, similar to 'OK?', 'right?', 'is it?' in English"
+          }
+        ],
+        "examples": [
+          {
+            "chinese": "这样 做，对 吗？",
+            "pinyin": "Zhèyàng zuò, duì ma?",
+            "english": "Do it like this, right?"
+          },
+          {
+            "chinese": "我们 去 你 家，好 吗？",
+            "pinyin": "Wǒmen qù nǐ jiā, hǎo ma?",
+            "english": "Let's go to your place, OK?"
+          },
+          {
+            "chinese": "这 是 你 的，对 吗？",
+            "pinyin": "Zhè shì nǐ de, duì ma?",
+            "english": "This is yours, right?"
+          },
+          {
+            "chinese": "你 是 学生，对 吗？",
+            "pinyin": "Nǐ shì xuéshēng, duì ma?",
+            "english": "You're a student, right?"
+          },
+          {
+            "chinese": "我们 明天 见，好 吗？",
+            "pinyin": "Wǒmen míngtiān jiàn, hǎo ma?",
+            "english": "Let's meet tomorrow, OK?"
+          },
+          {
+            "chinese": "今天 很 冷，是 吗？",
+            "pinyin": "Jīntiān hěn lěng, shì ma?",
+            "english": "It's cold today, isn't it?"
+          }
+        ],
+        "usage": "Tag questions with 吗 (ma) are used to confirm information or seek agreement. Common patterns include using 好 (hǎo) for suggestions, 对 (duì) for correctness, 是 (shì) for identification, and 可以 (kěyǐ) for permission.",
+        "relatedPoints": ["Yes-no questions with 'ma'", "Tag questions with 'bu'"]
+      },
+      {
+        "title": "Yes-no questions with \"ma\"",
+        "structures": [
+          {
+            "pattern": "Statement + 吗？",
+            "explanation": "The most basic way to form a yes-no question in Chinese by adding 吗 (ma) to the end of a statement"
+          }
+        ],
+        "examples": [
+          {
+            "chinese": "你 喜欢 咖啡 吗？",
+            "pinyin": "Nǐ xǐhuan kāfēi ma?",
+            "english": "Do you like coffee?"
+          },
+          {
+            "chinese": "他 是 你 的 老师 吗？",
+            "pinyin": "Tā shì nǐ de lǎoshī ma?",
+            "english": "Is he your teacher?"
+          },
+          {
+            "chinese": "你 累 吗？",
+            "pinyin": "Nǐ lèi ma?",
+            "english": "Are you tired?"
+          },
+          {
+            "chinese": "这 是 你 的 书 吗？",
+            "pinyin": "Zhè shì nǐ de shū ma?",
+            "english": "Is this your book?"
+          },
+          {
+            "chinese": "你 饿 吗？",
+            "pinyin": "Nǐ è ma?",
+            "english": "Are you hungry?"
+          }
+        ],
+        "usage": "Yes-no questions with 吗 (ma) are formed by adding 吗 at the end of a statement. To answer: use 对 (duì) to affirm, or repeat the positive/negative form of the verb/adjective. For positive questions, repeat the verb to affirm or add 不 before the verb to negate. For negative questions with 不, use 对 to affirm or the positive verb to negate.",
+        "relatedPoints": ["Affirmative-negative questions", "Tag questions with 'ma'", "Questions with 'ne'"]
+      },
+      {
+        "title": "Affirmative-negative questions",
+        "structures": [
+          {
+            "pattern": "Verb + 不 + Verb？",
+            "explanation": "Basic affirmative-negative question pattern with single-character verbs"
+          },
+          {
+            "pattern": "Adj. + 不 + Adj.？",
+            "explanation": "Used with adjectives to ask if something is or isn't a certain way"
+          },
+          {
+            "pattern": "First character + 不 + Full verb？",
+            "explanation": "For two-character verbs, typically use the first character + 不 + full verb"
+          },
+          {
+            "pattern": "有 没有？",
+            "explanation": "Special pattern for the verb 有 (yǒu)"
+          }
+        ],
+        "examples": [
+          {
+            "chinese": "是 不 是？",
+            "pinyin": "Shì bu shì?",
+            "english": "Is it or isn't it?"
+          },
+          {
+            "chinese": "好 不 好？",
+            "pinyin": "Hǎo bu hǎo?",
+            "english": "Is it good or not?"
+          },
+          {
+            "chinese": "去 不 去？",
+            "pinyin": "Qù bu qù?",
+            "english": "Are you going or not?"
+          },
+          {
+            "chinese": "喜 不 喜欢？",
+            "pinyin": "Xǐ bu xǐhuan?",
+            "english": "Do you like it or not?"
+          },
+          {
+            "chinese": "你 有 没有 钱？",
+            "pinyin": "Nǐ yǒu méiyǒu qián?",
+            "english": "Do you have money or not?"
+          },
+          {
+            "chinese": "你 去 不 去？",
+            "pinyin": "Nǐ qù bu qù?",
+            "english": "Are you going or not?"
+          },
+          {
+            "chinese": "他 是 不 是 你 的 朋友？",
+            "pinyin": "Tā shì bu shì nǐ de péngyou?",
+            "english": "Is he your friend or not?"
+          },
+          {
+            "chinese": "今天 冷 不 冷？",
+            "pinyin": "Jīntiān lěng bu lěng?",
+            "english": "Is it cold today or not?"
+          },
+          {
+            "chinese": "你 想 不 想 去？",
+            "pinyin": "Nǐ xiǎng bu xiǎng qù?",
+            "english": "Do you want to go or not?"
+          },
+          {
+            "chinese": "你 认 不 认识 他？",
+            "pinyin": "Nǐ rèn bu rènshi tā?",
+            "english": "Do you know him or not?"
+          }
+        ],
+        "usage": "Affirmative-negative questions are formed by stating both the affirmative and negative forms of a verb or adjective. These questions offer the listener a choice between 'yes' and 'no'. For two-character verbs, the common pattern is to use the first character + 不 + the full verb. The verb 有 (yǒu) has a special pattern: 有没有.",
+        "relatedPoints": ["Yes-no questions with 'ma'", "Tag questions with 'bu'", "Simple rhetorical questions"]
+      }
+    ]
+  }
+]
